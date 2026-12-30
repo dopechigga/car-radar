@@ -1,158 +1,73 @@
 {
-  "generatedAt": "2026-12-29T15:53:01+08:00",
-  "nextUpdate": "2026-12-30T09:00:00+08:00",
+  "generatedAt": "2026-12-30T15:36:37+08:00",
+  "nextUpdate": "2026-12-31T09:00:00+08:00",
   "scope": "仅收录汽车行业、品牌、车型、技术、政策与车主安全相关公开信息",
   "items": [
     {
-      "id": "news-c8d61a5557fdb6",
+      "id": "news-d32ee63fac4c01",
       "type": "event",
       "category": [
         "正在爆",
-        "新车情报"
+        "行业数据"
+      ],
+      "hot": 97,
+      "create": 95,
+      "time": 412,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 08:44",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "比亚迪",
+        "小鹏"
+      ],
+      "models": [],
+      "title": "10月新能源销量公布，比亚迪冲刺50万月销，小米小鹏起飞了",
+      "summary": "36Kr于12月30日 08:44发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 36Kr",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：36Kr",
+        "发布时间：12月30日 08:44",
+        "热度信号：命中 3 个汽车主题，跨源/重复 3 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "36Kr",
+          "publishedAt": "12月30日 08:44",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Zelh0MXB5SlVaNEFSR05UVXZLRVNUZ19PbS0wTW5MRWltMU52SkNWM3VzbU9YdWphOXM5Mm1qdlVtZlp5c2wzYUUwVVE4Zw?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-4eb9b270931396",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
       ],
       "hot": 99,
       "create": 97,
-      "time": 67,
+      "time": 72,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:44",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [
-        "海狮06EV"
-      ],
-      "title": "海狮06EV 2027款到底上市没？12.29万起与“尚未发布”两说法并存，一文说清 +FAQ",
-      "summary": "新浪网于12月29日 14:44发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 14:44",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 14:44",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zMjNhdlRPa3VSdmJELXAyeHlSYkpZNmFROE50anhCdXJzVFZIZWlSYTRxdi15OEotMkFvbnp3NWl1NU1feTBsSGFpbHNMXzJTekEtcjNrT2wtN0FEOFQ0?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-33fb02b9a02c53",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 98,
-      "create": 96,
-      "time": 262,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 11:30",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "理想"
-      ],
-      "models": [
-        "理想L9",
-        "L9 L"
-      ],
-      "title": "车门摔不响，车厢变床，老外体验理想L9 后的震撼|理想 L9 Livis|Sam Kolder|中国车_新浪新闻",
-      "summary": "新浪网于12月29日 11:30发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 11:30",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 11:30",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mcHFYS2pVWGtSYXc3TkJUeEFhV3B1TEZFMmN5WnI5R3JVYVdqWkhXZzN3VXZKRjNiQ2NxSnpMSkh3YUpQbmVMQS0xR2taUjg2OXhIMGJ0dHhHc1BiZTJlYjdJSQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-5f29546fd73ec6",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 98,
-      "create": 96,
-      "time": 286,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 11:06",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "阿维塔"
-      ],
-      "models": [
-        "T09",
-        "EX8"
-      ],
-      "title": "【视频】底牌全亮！阿维塔T09定档12月29日，林肯EX8为何要接招？",
-      "summary": "汽车之家于12月29日 11:06发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 11:06",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 11:06",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iem9LbVF4aFN0LWlFWFMwd2x1T2ljZUtfbWJTMEF3Qkk4cnZIOXF2cW5CUklqV29OZnl3U05IR01YenJZNzdJblhseHlxQXdmVnpPNmFBV3NfdFk?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-fc9b3221ec37cb",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 98,
-      "create": 96,
-      "time": 324,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 10:28",
+      "eventDate": "12月30日 14:24",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
       "models": [],
-      "title": "方程SL上市时间确定2027年上半年，车长超5.2米/三电机四驱+FAQ",
-      "summary": "新浪网于12月29日 10:28发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "代步适合买纯电车吗？先看充电条件再决定，这份选购指南说透了+FAQ",
+      "summary": "新浪网于12月30日 14:24发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：新浪网",
-        "发布时间：12月29日 10:28",
+        "发布时间：12月30日 14:24",
         "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
       ],
       "angles": [
@@ -162,1302 +77,38 @@
       "sources": [
         {
           "name": "新浪网",
-          "publishedAt": "12月29日 10:28",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLN3NPQnBHOXFBNkZRdmxsX0VIdHRsMmtnT2wtZHBFMmhIWDUxM1ZaUTEwaEkwWDVDN0tPM0RlTE9PdTNJeVlYOUdqNjduZVptRDBSa2JWWnh5V2pZM1hv?oc=5"
+          "publishedAt": "12月30日 14:24",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBSlFPU3pDZy1hYl9QNnZuakhmdmc0YlFSN01hLTBJRXBBOXgyN1dEX25rR3UxZHhocTB0dHdkTFQ0RVIzNGRqcWtVQzh4VW9tZVFhOUgwdTVqR0h5eXR0bGlBTEp4aXBjbDNPZG4xOTk4Zw?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-ab1d72508dba3d",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 98,
-      "create": 96,
-      "time": 348,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 10:04",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "6.99 万元起，全新艾瑞泽 7 上市，家用轿车再添新选择",
-      "summary": "汽车之家于12月29日 10:04发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 10:04",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 10:04",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbUYtNldnUWVkZVZzMTB6UEtpS1BPRzE4V2hqdkR2OElORFhYajBYQVZfRy1nb2x3NGJ5UUlCMk9RY0xSaWFBRTE4SXQ0TjBtRHkwaTlHYTlROFE?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-ec4cc67b782669",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "智能驾驶"
-      ],
-      "hot": 98,
-      "create": 96,
-      "time": 352,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 10:00",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "四台新晋年轻派大五座SUV横评：13.98万起的新秀如何把颜值空间智驾都拉满",
-      "summary": "新浪网于12月29日 10:00发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 10:00",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 10:00",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GdEJnT2FVbFVER0Zxd243a1RfOS1MQlNfVHZXM3ZtUG1mMmdNUC01c1NLVDlSYTRyN1lVX3d5RnRyQ3BXOUtvYVdIenlmRURIdDVmdjBidFI5NDRnMVo0?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-131857e29f2ac6",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 97,
-      "create": 95,
-      "time": 472,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 08:00",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "小鹏"
-      ],
-      "models": [],
-      "title": "小鹏芯片业务新进展：芯片公司极睿智芯达成重要合作",
-      "summary": "车东西于12月29日 08:00发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 车东西",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：车东西",
-        "发布时间：12月29日 08:00",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "车东西",
-          "publishedAt": "12月29日 08:00",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BdGtxTXh5dDBjemNnTXVEV2xMRzNaNG80Y0hjbXlCZ0s3VWk4TUQxSFRBMVE2Y1d6NDhSQU4zY05tVUhEZFZPVE9tcVJLQQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-1fab1ecaffeb05",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 97,
-      "create": 95,
-      "time": 503,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 07:29",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "12月29日每日车讯早知道三场新车发布扎堆2027汽车强标进入倒计时",
-      "summary": "汽车之家于12月29日 07:29发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 07:29",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 07:29",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YOXhfZ3prU1pOT0tRQlhvbXRaY0U5bVdpVHpEWDN4Q3ppMW5IRkx5akxFbWc3ZVFWeHZKS3JhRG5sT25VejdfR3dTZTh6WmNUNEI2Tklqc1d4dHM?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-b5079628db148b",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 871,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 01:21",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "质量可靠的车推荐哪款值得买？2026 J.D. Power新能源质量榜车型费用与价格参考+FAQ",
-      "summary": "新浪网于12月29日 01:21发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 01:21",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 01:21",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0bThHeWQzWWp0LWYwRXhzTU9HOEc0SnBDdHVfcEV6XzdyM3FhanJZbGx2ZzZGeG1yTEpXX2xTZlVJY2REUEI5YkxYS0tuYWhyMksyRjlGN3A1TFhjUl9fdWZkTFhLSE9rQjJrVWFVT0FiQQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-9675d94d804cfe",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "行业数据"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 936,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 00:16",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "丰田"
-      ],
-      "models": [],
-      "title": "11月全球车企销量：四家中国车企入围，丰田有点危险",
-      "summary": "汽车之家于12月29日 00:16发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 00:16",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 00:16",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPNk9ZNGtfRG1FYWNMOERZRHF4V1pid3c0Q1dYek9OSU10bWhzcnl6dXQ0UjZ0dld2MTA3ZWdWbE5FTThsc0twRlZjNVFBbWJaXzgtaDlhQ19vWTA?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-82c39bdb18088b",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 1018,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 22:54",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "30余家车企报名参评汽车奥斯卡 投票通道开启 28项大奖等你来拿！",
-      "summary": "汽车之家于12月28日 22:54发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月28日 22:54",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月28日 22:54",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uMllhSzlLaVlDWVJyRHBlLTh5ckNWNWZ4TGw1bmxzRUZOblhOeS1ic2VXM2E0Um0tNkhEU1NvYWsxZGIxd2RPUlRFeTNLMU9NMHE1UXA2Zkx1Ymc?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-54162a962be6f9",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 1070,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 22:02",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "新能源汽车销售渗透率首破70%，现在买车该选纯电还是燃油？3个维度说清+FAQ",
-      "summary": "新浪网于12月28日 22:02发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月28日 22:02",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月28日 22:02",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05MTItR3BnUUhsUnltREFCRHVOa0tudDhKZ2F2QldFY3J3dE9MTXVRSnZEMWxiN0daZUlBOVhxaVZSSkpxTHl2QVBkWUZldzNHRG9aVTNqWVdHMkdJcVpN?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-295eb56bae2c12",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "行业数据"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 1075,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 21:56",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "比亚迪",
-        "特斯拉",
-        "起亚"
-      ],
-      "models": [
-        "海狮07销量超特斯拉Model"
-      ],
-      "title": "4月澳洲销量榜：比亚迪超起亚排第二，海狮07销量超特斯拉Model Y",
-      "summary": "汽车之家于12月28日 21:56发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月28日 21:56",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月28日 21:56",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YYXF6a1JPNU43Zk1SY1hJd2NWWi1GWVAzMnU3SnpsdzZ1NF9VR1g2YmUxWUdJeXl5eGhaUzcwUTFpejNwSW9HZE4wQTFvTW1iSHFWSGlfQ1ZGRjJqMmc?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-1164fc8b05f079",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 1135,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 20:57",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "比亚迪",
-        "吉利"
-      ],
-      "models": [],
-      "title": "2026上半年车企净利润排行榜：比亚迪第一、吉利第二",
-      "summary": "汽车之家于12月28日 20:57发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月28日 20:57",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月28日 20:57",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51d2U4RnNhUjRYeDlWekVENWhHSXRzZ2NqVEw2VmFjVkZ2Tnh3RC1WYUZlWGxSSnB4V2lwLVVsYjhPdkxwYThiNGNtcVA2ckZiSEgwYTJwRnZuWFZtZHc?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-c5dc387d80f319",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 1146,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 20:46",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "新车上市多久后买最划算？6-12个月黄金窗口+3大节点，附配置版本对照与优惠条件+FAQ",
-      "summary": "新浪网于12月28日 20:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月28日 20:46",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月28日 20:46",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yaVhjd0ZxYk96bzFtU3RGS2o1c3VjaWl1THpwVEo2WXRSTXpBQ2IwSndZS2MxcHY4WGNEN3pxdURiSmQzTjFBLVhZMEZCV0g4Y29kQWRzZkVnMmoyTkJJ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-810f0b8b87bcce",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 1215,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 19:37",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "吉利",
-        "奇瑞",
-        "零跑"
-      ],
-      "models": [],
-      "title": "零跑年销破百万，出口超22万辆，奇瑞吉利差一步",
-      "summary": "汽车之家于12月28日 19:37发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月28日 19:37",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月28日 19:37",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCTGc2eU4yUm1ZLXF4T1hkSWo3S2RueEZTcC1YMXNBSE5SVk92dXo0LUd0aTMwRjZ6N3QtUl9VV2ZwbnNLM0JJWldMZW5wd2tybTV5T2hoY254NFU?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-3a0046a302d033",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "行业数据"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 1221,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 19:31",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "零跑"
-      ],
-      "models": [],
-      "title": "零跑提前破百万销量 出口超22万辆",
-      "summary": "汽车之家于12月28日 19:31发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月28日 19:31",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月28日 19:31",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pSVFjZ0ExZExCQWhNMlotbVlDbmtQWGh2R0FvckVPdUd2anZJdkt3UkxpVU9BZjZoc3paalROd3cwd2FZOTJpT1oxMDlRLVdldWhWdTEwc1RfMW8?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-febb5f8ef4e2c7",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 1255,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 18:57",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "13.98万起的大五座纯电SUV怎么选？四款近期上市新车横向盘点",
-      "summary": "新浪网于12月28日 18:57发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月28日 18:57",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月28日 18:57",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJRWV2YWdCVWlQcFZ5NUE3c0ZZUWM3WkxEZm1BQUpQUjBWcy1KUUllcTQ5eGVMV2tXUlJBSlVqTDlOaU56RURPLWRBeE5qN1AtLTZwUnk5UklWbGpULUVJ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-47b2d5be1dd94a",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 1297,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 18:15",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "奇瑞"
-      ],
-      "models": [],
-      "title": "奇瑞全新艾瑞泽7上市：2770mm轴距+1.5T鲲鹏动力，8.39万起售+FAQ",
-      "summary": "新浪网于12月28日 18:15发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月28日 18:15",
-        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月28日 18:15",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NSDhNQjJXTk92SFhjcGlYaWZhQUNVSWlMdFEza1dDWFpaQjNRRWxkX3lhcVppOTJyQVhqamdFSVo5Qy1FME5VUDhPaERneDJsajBmdjMtVWtQUENGc3JZ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-f1a4bd0d2dbdd7",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 97,
-      "create": 95,
-      "time": 306,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 10:46",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "腾势",
-        "问界",
-        "大众"
-      ],
-      "models": [
-        "问界M9",
-        "D9"
-      ],
-      "title": "大型车怎么选？大众Tayron、问界M9、腾势D9三车对比+FAQ",
-      "summary": "新浪网于12月29日 10:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 10:46",
-        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 10:46",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GLXc3TnRaaUI4TmlIUkVXTWV5bFgtUFQ0LTVTaVZxb1I0dGZEdzR6ZkhmM3BIWE1rRXZyWGdGUDZ5Qmh0djZWV3RkYjhKY0tIUjRkUWdjNXh5Wi1YYnlVa0VOc3BNOTBQaGJHdFp0Y2tuUQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-aa3878219b01b0",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "智能驾驶"
-      ],
-      "hot": 97,
-      "create": 95,
-      "time": 316,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 10:36",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [
-        "L3",
-        "L4"
-      ],
-      "title": "上海：加快推动L3、L4级自动驾驶汽车量产应用",
-      "summary": "凤凰网科技于12月29日 10:36发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 凤凰网科技",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：凤凰网科技",
-        "发布时间：12月29日 10:36",
-        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "凤凰网科技",
-          "publishedAt": "12月29日 10:36",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xVERsWWVyY3Q0aTBjQzc4Zi1VbnBQOTZiOUxlS0FQZ2VkTW9pUnN0eHJadGRqbUJuaURZQjhHbFhpQzdONWZ4T0J3eFI?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-b4bfc0fe6418cb",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 997,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 23:15",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "乐道",
-        "理想",
-        "问界"
-      ],
-      "models": [
-        "X9",
-        "问界M8",
-        "理想i9",
-        "L90"
-      ],
-      "title": "4款高智能大六座SUV家庭横评：奕境X9/问界M8/理想i9/乐道L90选谁？+FAQ",
-      "summary": "新浪网于12月28日 23:15发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月28日 23:15",
-        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月28日 23:15",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nbWZmT0doTE5ubTNEb2ZQdllxY3hkSVdiNktnRDNTU1ZXREJ0NDVQMmY2ZWZJV2J6anJHdGJvNGU1LXh1UDdzM29HRVhrNTdfNEh1bE1zOGZ1amd1RnZZZnZ0aS03X3hYRjczWlhGSnc5QQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-9ad5989543b13b",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 1250,
-      "timeText": "24 小时内",
-      "eventDate": "12月28日 19:02",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "比亚迪"
-      ],
-      "models": [
-        "L3"
-      ],
-      "title": "比亚迪高管直言：现在L3架构汽车，未来也不能OTA升级成L3",
-      "summary": "搜狐网于12月28日 19:02发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 搜狐网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：搜狐网",
-        "发布时间：12月28日 19:02",
-        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "搜狐网",
-          "publishedAt": "12月28日 19:02",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjNPVkIyMjVfWWNMcVEwSmNieFA2NUxHRGZhbHRIam0xcVE5WFlJSDIxMTdhY0hOalh0UmJkUnRGWWpfalRDaHFreXk0b0J6dmFrM042dWJKNkU0MHl6X0REMjAtdGpqSWd1cXFxMkdGZkstc0FUcGFJejZLb0hFVXhQNE5Yb0Q2?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-a0953c44881cdf",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "补能与续航"
-      ],
-      "hot": 96,
-      "create": 94,
-      "time": 1,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:51",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "老小区没车位能买电车吗？2026年充电方案与成本全解析+FAQ",
-      "summary": "新浪网于12月29日 15:51发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:51",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:51",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10NnVKTVRQRlBtS2JTZTB2aUs1OF9YQlJmb2tRV0lUcm12V3Y2UC00eWduYUI5WXAxZ2ZHX2hNZkZ6VzNxRms2SnVtd3MyeUFpTnV6aHFqVEJjcjNPekNz?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-3ea9464b87bc05",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 96,
-      "create": 94,
-      "time": 1,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:51",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "比亚迪"
-      ],
-      "models": [],
-      "title": "比亚迪天神之眼C城市领航上线：超300万辆免费OTA，配置与升级节奏一文看懂+FAQ",
-      "summary": "新浪网于12月29日 15:51发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:51",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:51",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKV0RDd2liLVNYMmluSldQQUpJT2RfTE5KdVVEWGwybFBfUjV4XzlVX1hmeEcxWUF3LXdNSS1Ca2IwMUxIblBvUFZZQ0oyTS11Z1QwTENRbUt0YnAydDIw?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-7de32b767432bf",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 1,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:51",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "15-20万露营车推荐哪款好？2026年6款热门车型实测对比+FAQ",
-      "summary": "新浪网于12月29日 15:51发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:51",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:51",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43Um5lblN0Y2pTNUZxVVo4RkhFTTVSM1p6MXpiMngxcVBWNWpoR3EyYzloT1g1dWR4LVk1NFltdEE1MkpSTlAzc3cwcnVDZms3LUdYM0RYV244aGdNRWdR?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-e92d7f9c7e1081",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 5,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:47",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "比亚迪"
-      ],
-      "models": [
-        "海豹比亚迪06ev怎么选"
-      ],
-      "title": "海豹比亚迪06ev怎么选？12款配置9.99万起，闪充与激光雷达下放，附版本对照+FAQ",
-      "summary": "新浪网于12月29日 15:47发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:47",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:47",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RX2tqaUhLMFpCbzBCUkdYdnJVVG55Q0lkaVRZLWpENXFGQ2JGU0lZSnFVd2pJTlN0dmVFSzh2dlFTOGNSMlh2alpLU0FoMF8zcDVqY2M2RUVpMmhhTjR3?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-f52c06d209d712",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "补能与续航"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 5,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:47",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [
-        "BJ60"
-      ],
-      "title": "BJ60魔核电驱版续航实测深度解析：满油满电1200km究竟虚不虚？+FAQ",
-      "summary": "新浪网于12月29日 15:47发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:47",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:47",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UZkNNbV9fZ09EQUZLYlRvck9hQ2ZSX3o3dFQ3MzhJZjRNYjhYQmF1QUNKTHZEZF90aE0yLXVvR1Q5dFpOQUpIclNfRWZKUnM0eGFORE5tamZCWGhBWGd3?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-a0777b6336d550",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 6,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:46",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "岚图"
-      ],
-      "models": [],
-      "title": "【视频】六年前他主持岚图发布会，六年后他成了车主！",
-      "summary": "汽车之家于12月29日 15:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 15:46",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 15:46",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPdTAyOC1Nd001RFVESWNUYlZBZldSN1AxVGhiZUlzWWVOZzRxdmM3NzNDQ3VqTmtNQVhVT1l6QWFoNHRCd1VEQmZBZUFhSEthNU5nZlc2amVXa1k?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-09c10878f02456",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 12,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:40",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "小鹏"
-      ],
-      "models": [
-        "小鹏G9L"
-      ],
-      "title": "【视频】拒绝冻手冻脚！冬季用车，小鹏G9L有什么妙招？",
-      "summary": "汽车之家于12月29日 15:40发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 15:40",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 15:40",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Kc0FpdG5KOFhyeVJMcWE3eUthYWJnREhoYUVfM01JVXFHSjJ2Y0M2dXY3RHlxa1g0TVZBZEt0ODVaQXdEaV84T3NNMW03NUtMZERvNU00S0N1ODg?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-0db3c9f57447d0",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 13,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:39",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "腾势",
-        "蔚来",
-        "理想",
-        "问界"
-      ],
-      "models": [
-        "M8",
-        "N9",
-        "ES8",
-        "理想L9"
-      ],
-      "title": "5.2米大车也能一把掉头？后轮转向横评：问界新M8对比腾势N9、蔚来ES8、理想L9+FAQ",
-      "summary": "新浪网于12月29日 15:39发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:39",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:39",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zZDJzRzk3alJXZ2ZSUEYzYW45aFlyNjl3WE56M1l0WVRueHRVcFN5bXdiTGlfal9nNzkyT0otLW91U1IxS0RocTJwd000cmlNRW9pazFwYzJ4X0lKbC0yeXJ6cEZjRWJtQkpYSEU0NEUyQQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-22d13345d0467e",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 21,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:31",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "高山PHEV是什么车？2026款插混版有什么特点与选购注意事项 +FAQ",
-      "summary": "新浪网于12月29日 15:31发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:31",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:31",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqc3F2VGY1VVVraVRtcHR3ZG8tQWFVSkpxbUZ1S1JlZlpmTmc5U0VTcVNaUU1hVXVnX1lER1pJY05qRHRMNFU5TjFzNjBVZDU3aU53YVMxRmpEQ3hLY0Z3?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-63baf7c8d113ed",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 29,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:23",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [
-        "S5"
-      ],
-      "title": "极狐阿尔法S5增程深度解析：WLTC馈电油耗4.5L实测数据全拆解+FAQ",
-      "summary": "新浪网于12月29日 15:23发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:23",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:23",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsc1dDRzlpNWE1LThjTmFqbEdNMF9SYnF5Xy1FUHNKbm5KQnBUS1d2eUd2aUlPVVNqLU96OE03UlpjeWpXWUFsb2owbWVJeFJiYko4VWFJUHp3RHdHbk5PaXA4QzNFYV9QV2hubG5mMVQyZw?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-28ed9706f20a79",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 31,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:21",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "小鹏"
-      ],
-      "models": [
-        "小鹏G9L"
-      ],
-      "title": "【视频】一颗激光雷达都没有，小鹏G9L Ultra纯视觉敢硬闯广州城中村",
-      "summary": "汽车之家于12月29日 15:21发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 15:21",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 15:21",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tSlN4ZURUS2k3ZUpLMjkwZDNSVi14TnhWclNrNnhZSUU0QzRkM1VnTXpYQXZTb3FHQmhaUjgxNzUzR2xZODhOXy03MlJyRkk5NnR6Y21HcmZGVHM?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-62ca50116143e0",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 35,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:17",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "车企供应链资本战升温：入股欣旺达动力后，小米又以3亿元入股中车电驱",
-      "summary": "Forbes China于12月29日 15:17发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · Forbes China",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：Forbes China",
-        "发布时间：12月29日 15:17",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "Forbes China",
-          "publishedAt": "12月29日 15:17",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wU0pkYjNTTU5uZDJTZXY3UG1BM051cVJQZ08yYzVFYjJmczNhcFZxalZicXpoNFVvejVBenJHSXZfaUktRVJPQ1pWU0tYMmlVZUtJaw?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-d19e7b9ef5553d",
+      "id": "news-f9b8f0bcb214e5",
       "type": "event",
       "category": [
         "正在爆",
         "车辆安全"
       ],
-      "hot": 95,
-      "create": 93,
-      "time": 38,
+      "hot": 99,
+      "create": 97,
+      "time": 115,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 15:14",
+      "eventDate": "12月30日 13:41",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
       "models": [],
-      "title": "势易2026丨车圈十大翻车名场面：从“老登”争议到踏板召回",
-      "summary": "搜狐网于12月29日 15:14发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 搜狐网",
+      "title": "15万到40万预算，8款新款大六座SUV智能驾驶与安全配置怎么挑？+FAQ",
+      "summary": "新浪网于12月30日 13:41发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：搜狐网",
-        "发布时间：12月29日 15:14",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+        "来源：新浪网",
+        "发布时间：12月30日 13:41",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
       ],
       "angles": [
         "从标题中的具体车型或事件切入，补充关键数字与背景",
@@ -1465,38 +116,241 @@
       ],
       "sources": [
         {
-          "name": "搜狐网",
-          "publishedAt": "12月29日 15:14",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0tPX2d5a1hoZGhUYlJOcUEwVlBDSjBDckJlRmVFaUx3Sl80eUFTb1NWY2hIeTk4VXU0RndoMFZVaEdQYUtpenRzX3Y4S3NBWnhPLXBYZDNzUFZKUVRHS3k3djVHWjZLeWVkMFhHSVpvSlBQUGNqdXdJSG1SVWxiWVJYdXRqRmp2?oc=5"
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:41",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GdXNnNmk0WVowc2h2bDNyRjBZLUVYZm9NbFZtdURrcjB5VVRhenpTaEtGYlVWelZkX0lrRWt4SHBzU2FhWTJLWmwzZlBtZ2QwQ2dzeHJVbkdiNklUWV9v?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-ffc12c4d6935a1",
+      "id": "news-543a2300f62ec4",
       "type": "event",
       "category": [
         "正在爆"
       ],
-      "hot": 95,
-      "create": 93,
-      "time": 40,
+      "hot": 99,
+      "create": 97,
+      "time": 133,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 15:12",
+      "eventDate": "12月30日 13:23",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "比亚迪",
+        "特斯拉"
+      ],
+      "models": [],
+      "title": "多数车企订单环比回落，周度新能源订单速览里的正增长信号|鸿蒙智行|比亚迪|特斯拉|小米_新浪新闻",
+      "summary": "新浪网于12月30日 13:23发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 13:23",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:23",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IcDJrT0xNUGczZ0k3MjJKb2lKbm90cTVHRk9RRXpWMnFmS2I1SEhvWUR6WUJ3WEFKN1BPWmw3SHpZTnZsWHFmUV9VZW9vSmVhV1VyeWpuZDRXTTlZSHlXcjlXTQ?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-be821aab65197a",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 98,
+      "create": 96,
+      "time": 195,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 12:20",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
       "models": [],
-      "title": "车企关税吸收空间收窄，2027 年车价或更多反映关税成本",
-      "summary": "盖世汽车于12月29日 15:12发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "买车会更贵？2027年汽车新政分批落地：“以旧换新”补贴新规发布，隐藏式车门把手退场",
+      "summary": "新浪财经于12月30日 12:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪财经",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪财经",
+        "发布时间：12月30日 12:20",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪财经",
+          "publishedAt": "12月30日 12:20",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TNE5fM2xGLWJSTjFCMWswVFB5QVVfTE5RUUJsTHB4YVRLbVU2cXZ1MFVFbkJkTXF5VHEzM240aVk0OTJQdEFTWEMzUWU4cWh0U3RMYXJmT0haUWhHUnA5bnJFdmFmNE13c0toNWd4d1RmMC1WM2c1MA?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-9da13061e75a16",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报",
+        "行业数据"
+      ],
+      "hot": 98,
+      "create": 96,
+      "time": 268,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:08",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [
+        "TOP10"
+      ],
+      "title": "2026年8月澳洲新车品牌销量TOP10",
+      "summary": "汽车之家于12月30日 11:08发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 11:08",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 11:08",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0dFhNX0dRNFMyNnVZYzdMNTMxRVVVTHJFbUhrMDBXWURqc3ZTVUFkTTBTbjJzU1p6LXJudVlpZWZjdDhMaEVHMXc3VTd1bXdqdDllYjdUMDR1amM?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-bd25eed272ef14",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 98,
+      "create": 96,
+      "time": 274,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:02",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "汽车品牌成长力观察：海外收入占比较高的车企，营收增长更快",
+      "summary": "新浪网于12月30日 11:02发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 11:02",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 11:02",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMm9mRDBLRUJjWk9CVmpYXzRPdUtaenA5NkJRMjZCa3ZUOU9PUWxuNTQ0THY1VVlTY0Yza3pzQV9RbWppOFhtOUZRUlFYOE8wNEg5QTVWa2ZMNGwwbS1xY2NoUW04UXV6LTE2aWJfWVJDam5DWnJpVktueU1NM1pnb2dRS3JzUGVPRWtDVm13?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-178d07f4a16258",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 97,
+      "create": 95,
+      "time": 384,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 09:12",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "12月30日每日车讯：三款新车同日上市，新能源补贴最高2万元",
+      "summary": "汽车之家于12月30日 09:12发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 09:12",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 09:12",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GQ2F2UGdISEU0Q2k4a05TSkRUR0gyUWZ2dDl3TWxMOTJTUGNlTm9CNDlHSHJuT1JpQ1prU0VzbV9CTzE1N05vcHJ5SnhjYkQ4ZGRtMnB5clU1WGc?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-a5165a96089eb2",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "行业数据"
+      ],
+      "hot": 97,
+      "create": 95,
+      "time": 470,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 07:46",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "【国际快讯】美国将长鑫存储从五角大楼黑名单中删除；日韩三大车企今年美国销量有望首超底特律三巨头",
+      "summary": "盖世汽车于12月30日 07:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 盖世汽车",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：盖世汽车",
-        "发布时间：12月29日 15:12",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+        "发布时间：12月30日 07:46",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
       ],
       "angles": [
         "从标题中的具体车型或事件切入，补充关键数字与背景",
@@ -1505,204 +359,480 @@
       "sources": [
         {
           "name": "盖世汽车",
-          "publishedAt": "12月29日 15:12",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZTE9ZZzA5SnNTMEtoMThpVEJiUlU3bF9yaVhucVhiOXkzdmp5MGI3dlJCMlR3c3N5c2haTi14YXU3Z3pqV1ljYUxtVS1pYTd1?oc=5"
+          "publishedAt": "12月30日 07:46",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92SUp2cEdZMGYtVmZrRncwamtIcW1yYWVvNkRvd2ZFenBuZ3NyMHQ5dUYzbFd6V0VzWVFRcXFydEllX0Q4dHQySklrbVczSzNL?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-5a562f6c3c5073",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 41,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:11",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "零跑"
-      ],
-      "models": [],
-      "title": "年销破100万！零跑这一年，把整个车圈都看傻了",
-      "summary": "新浪网于12月29日 15:11发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:11",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:11",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44dTVCSUw4N0NRcDRFV3YxVFlQUkkyNlVCUUlUN1VBMm1ydGVrUFppZVNMZHpMNFJRcXVobUJ2VmNrLXZJYTFDMVdIbXhhZDhINUdDbWhKSURUdldXVFlPVnlJeExTeTdXWlpPWjhYdDFMUQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-251e0b8cd200b1",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 42,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:10",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "埃安"
-      ],
-      "models": [
-        "Ray7"
-      ],
-      "title": "【视频】13万级埃安Ray7，兼顾智能辅助，更有驾驶乐趣",
-      "summary": "汽车之家于12月29日 15:10发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 15:10",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 15:10",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NVk1ZNmZYLTNKNHNRLXNOaWJ5YmtCXzN2TTVjVW4taFRlV1pmNXE3VTM2emFVUy1RcUNpWE5RUGRXeG9XWmFvcW9TM2lzOURSZUU3T3laR1M4UElnOVY1dTBKbkNITHVHdzJR?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-5a67a5df689af2",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 47,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:05",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [
-        "Top3"
-      ],
-      "title": "6款15万内新能源SUV自驾适配度Top3：谁更适合周末出逃+FAQ",
-      "summary": "新浪网于12月29日 15:05发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 15:05",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 15:05",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GeHpMXzRqbTRGbDhEOTAwb1Z5cldFZFNMTUZnV1hhal9kQnRPeWMzZC1HWXRFUnJBNUxGMm5lTFJjMzNQMWtQdThUdmNiN0JIX00xNmFEeGRYR3A5d19kV19lZC1lVlVMOXctbzNuS19DZw?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-e23de37f87d4c2",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 48,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 15:04",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "长安",
-        "启源"
-      ],
-      "models": [
-        "A06"
-      ],
-      "title": "城区领航加入，长安启源A06三大系统升级，这次OTA值不值得关注？",
-      "summary": "汽车之家于12月29日 15:04发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 15:04",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 15:04",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43dENUU3RKOHZUMmVQSURFdFkzNTVFQUdPSWlOYUlHbFlkOXZJVjcyMzhma1FjSFJ4SUl1QnVuUXFDZEN2c3FJU0x0X0UzcjBONUxkVi0tSkhmTk0?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-05e21ebda8fa92",
+      "id": "news-aa88638c6ba339",
       "type": "event",
       "category": [
         "正在爆",
         "新车情报"
       ],
-      "hot": 95,
-      "create": 93,
-      "time": 50,
+      "hot": 94,
+      "create": 92,
+      "time": 1004,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 15:02",
+      "eventDate": "12月29日 22:52",
       "status": "公开新闻源已采集",
       "brands": [
-        "长安",
-        "启源"
+        "腾势"
+      ],
+      "models": [],
+      "title": "【视频】售53.99万起，腾势Z正式上市",
+      "summary": "汽车之家于12月29日 22:52发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月29日 22:52",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月29日 22:52",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZXZIM2JsQXJ2SzY3NTNyTXlVSVNoTVktWlBQTW02VEdsT3VrclFjNXBVNERkZm5SYkItaE9aWWlyQ3Q5M3AtdGdMRUN3N2JLLVRVVjJPMVBnRDg?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-7d37716374d3a3",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 1012,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 22:44",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "30万级大六座SUV怎么选？纯电与增程六车四维横评+FAQ",
+      "summary": "新浪网于12月29日 22:44发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月29日 22:44",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月29日 22:44",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OQWtQYUloblZFSzZTZjk4ZElqNFBNSFViN2JnRkxlZmFLUnh2MGRaWG5GdXNNc2lJcjZKYkhkSmlRQW5ZQktkbS1qRGcxRVp2d0t6dVljWFZGVy1iYmtN?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-d1fbd800ce0e53",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "行业数据"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 1286,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 18:10",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "预计2027年韩国国内汽车销量为168万辆…出口与生产预计下滑",
+      "summary": "재경일보于12月29日 18:10发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 재경일보",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：재경일보",
+        "发布时间：12月29日 18:10",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "재경일보",
+          "publishedAt": "12月29日 18:10",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94SGFVRW1yVk9XRXF1ZmtvbXpzY1MwMVJiRld6RjBHUlVmWEZpZ2w1ajhDSVN0X28yNEFFX1N2XzVpSGpnQmhqMmRxVUVQRGcxaWxIS3ZXaHJOc0RUNjRiNVl3?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-e590a4a774656a",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报",
+        "补能与续航"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 1321,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 17:34",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "极氪"
+      ],
+      "models": [],
+      "title": "2027款极氪7X四季度上市新增85kWh电池价格不变",
+      "summary": "汽车之家于12月29日 17:34发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月29日 17:34",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月29日 17:34",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFQTFRMl83NElJYjNLM1RESmtoVGF0eFQ4bUxoVy0wNTRRUDhkeXhIQ2FDd281SmR6Wmh3aWtYamgwRjZ3aS00dzExaDhYVEZzSzJJTVMwMXp5ajhpOUE?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-901e65a0a1e6eb",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 1380,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 16:35",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "智驾险试点落地 辅助驾驶保障体系开始补位",
+      "summary": "汽车之家于12月29日 16:35发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月29日 16:35",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月29日 16:35",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBacDZOam9vdUNqNW5TRDdNRlREYnA4NFBuN0JBdVQtZHFxWDI1SUlTTXZ3dmlCV1hHNm5NWnRiZS1uZlkyZWxDTjZxaXNBQzF4bkQyTVlOcTI0OXFEcmV2UGptSzdiMmFSMUIw?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-f39b029effcd83",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 1388,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 16:28",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "代步适合买插混车吗？先看充电条件再决定，插混城市通勤真能省钱但有三点要注意+FAQ",
+      "summary": "新浪网于12月29日 16:28发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月29日 16:28",
+        "热度信号：命中 2 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月29日 16:28",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84WWFXSzNqZnphdnUyNGtYV3RnT0wwb1BrYll6QVN6ZEdGNnNZLUNiVmxhWUZtRkhFQkVRU2VjaXdtV3FYZmxLanV5YXFEYXdBQVh2NmZqcjVnLUsteFA0?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-777da5527ea16f",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "车辆安全"
+      ],
+      "hot": 97,
+      "create": 95,
+      "time": 344,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 09:52",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "福特"
+      ],
+      "models": [],
+      "title": "福特更新召回警示，涉事SUV 行驶中也存在尾气泄漏风险",
+      "summary": "盖世汽车于12月30日 09:52发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 盖世汽车",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：盖世汽车",
+        "发布时间：12月30日 09:52",
+        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "盖世汽车",
+          "publishedAt": "12月30日 09:52",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5NW4xRWppR2EzMkE0RlJGZDR4MTRlZzVJdHhHc0JmYTkxRkRMenExQlJNNVQyRVlvZVhnelFrczlIOFQyVXJQc2d2MEFQa2hD?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-91cc72ce3b147f",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 96,
+      "create": 94,
+      "time": 509,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 07:07",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "奇瑞"
+      ],
+      "models": [],
+      "title": "6.99万元起！奇瑞重磅新车上市，年轻家庭终于等到了",
+      "summary": "汽车之家于12月30日 07:07发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 07:07",
+        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 07:07",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUUZnT0V5VXozcDh6Q2xLbWtpTURRa2lBalJDT29fRzAtZ0xCMldPTlZGWDJVUncxLWJVWnBsLVRLN25meTFxRzBxamhrUHc0cV9lWjZQblVpbEk?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-bda5d201b1ca10",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 1097,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 21:18",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "五菱"
+      ],
+      "models": [],
+      "title": "大七座！五菱星光M实车图发布",
+      "summary": "搜狐网于12月29日 21:18发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 搜狐网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：搜狐网",
+        "发布时间：12月29日 21:18",
+        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "搜狐网",
+          "publishedAt": "12月29日 21:18",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaFJpU1FqTnpQb3BmaWdBZ1huRE1oYmRZeml4Q1JUM1dldWR2SXNOZldLb2wwc2toRTZlMFhESHdCbDFWRktzSnZvYU1HUlBlXzJzMFUzVzhZTFJiYUJCTURlY1JPMzVBam04bEVrX2ZkcGlCamdqVDc4SjcyOWdPcEtQWThISWNP?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-7330cc7e817497",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 1188,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 19:47",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "腾势"
+      ],
+      "models": [],
+      "title": "【视频】腾势Z驾驶舱体验",
+      "summary": "汽车之家于12月29日 19:47发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月29日 19:47",
+        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月29日 19:47",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pN21kZmdjMHVXZ0lmdTVIOVlTM01mWFQwbU1jdkRZdmdEWkExb05oX2hxZzdKRG5mOXFmaUR5OGdRa21SMDBNa1NOenRBcUp4VHE0WG9UaDluV1E?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-b075ad9a8840c0",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 91,
+      "create": 89,
+      "time": 1376,
+      "timeText": "24 小时内",
+      "eventDate": "12月29日 16:39",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "银河"
       ],
       "models": [
-        "A06",
-        "SDA 2"
+        "M8"
       ],
-      "title": "天枢三件套进阶长安启源A06推送SDA 2.0.2 OTA升级_新车上市",
-      "summary": "中金在线于12月29日 15:02发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "华境S对比银河M8，轴距差75mm纯电续航差105km",
+      "summary": "汽车之家于12月29日 16:39发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月29日 16:39",
+        "热度信号：命中 1 个汽车主题，跨源/重复 2 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月29日 16:39",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CXzF2ZVVzY2lpSWVvTmFlQVFJSkpucXVXaDFCUzNqVEcyQnVSUWkwbHdmRG90MDdMSzY5d0UwRGZjWldVSmp3RlN2V29LalF4S1p4V2lnbFhYNEU?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-d45c315ddabb25",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 96,
+      "create": 94,
+      "time": 9,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 15:27",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "智己"
+      ],
+      "models": [
+        "LS6"
+      ],
+      "title": "配备全线控灵蜥底盘智己LS6 NEO超级增程将于2027年1月7日上市_新车上市",
+      "summary": "中金在线于12月30日 15:27发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 中金在线",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：中金在线",
-        "发布时间：12月29日 15:02",
+        "发布时间：12月30日 15:27",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -1712,15 +842,181 @@
       "sources": [
         {
           "name": "中金在线",
-          "publishedAt": "12月29日 15:02",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Dd0NjcUFuOXZwUmlMR2x5QkI3b3A5dUhLT0pwYzN6RnhZSjlDbWNVOVhUQjVhdXZuWV9UdkVpNUdCM3J0YVIwVWVyaGJvMmdueTNwV3FrWmEyUlA1Z0l6bXFGMmVic1B4VzV6bExR?oc=5"
+          "publishedAt": "12月30日 15:27",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6dTZZVW9hVlVHZ3hWZUhCZkowXzh5LTVBY1EtaVNjM2diUjJkQnZ2VTdtVkpWdVRURFhpRkwyM1A0MTY5d0laY0VOdUFRR1NGbXV3cGNxcnZQcXRqX2ZLZEVBV1RtZ2pOeEpiRWpn?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-18c4c71e6b0614",
+      "id": "news-a3f9229ef7fdd3",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 96,
+      "create": 94,
+      "time": 15,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 15:21",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "荣威家越07插混怎么选？增程版220/320km续航+激光雷达配置差异一文说清+FAQ",
+      "summary": "新浪网于12月30日 15:21发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 15:21",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 15:21",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXcXhVMTJJQ2VnUndkN1dTLWJqMkduaWdBWG1XS2hCRUlyVVhkUUU4WUpjc2R5T0FSMzZLWGdLdWFkZE05djRDRkowRzlzOFFRQjB2N0ZJbmptMTc4V0N3?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-927598dd115494",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶",
+        "车辆安全"
+      ],
+      "hot": 96,
+      "create": 94,
+      "time": 18,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 15:18",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "腾势",
+        "问界",
+        "智己"
+      ],
+      "models": [
+        "X9",
+        "问界M9",
+        "N8L",
+        "LS9"
+      ],
+      "title": "4款大六座SUV横评：奕境X9、问界M9、腾势N8L EV、智己LS9，谁的智驾与安全更护得住全家？+FAQ",
+      "summary": "新浪网于12月30日 15:18发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 15:18",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 15:18",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wb0NXenJXWG5zNUZjQWRBa1BSd0h2U1FqUHdBMnExRnQ1emM4TUR1dFFidDFQa3Z6ZWVablpYNW5FSkd5Z2xnYi1GZFdFNmluYlZGZjI4WGI2X3lkZWtVWTlicE1EeUtmbzZFUG8wV040UQ?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-3e405d09d319a1",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 96,
+      "create": 94,
+      "time": 19,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 15:17",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "16万买纯电SUV，周末带娃露营三车后备厢差距有多大？",
+      "summary": "汽车之家于12月30日 15:17发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 15:17",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 15:17",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EcEEtWDNFTGdBVHRyb2ZEMHFDcmdTR3NLZnRxR3lLWGs3Y1FRRVprWURhNTM3Y3d4RFhNZGJ6aF9CcjJ0SGpWSVhnWkExXzI3clEySF90aTlTd3M?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-3593e2e7a4ff18",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 96,
+      "create": 94,
+      "time": 29,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 15:07",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "新能源皮卡进国补了！有旧车最高补2万，没旧车也能补1.3万",
+      "summary": "汽车之家于12月30日 15:07发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 15:07",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 15:07",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZFNheEJLQS1PaHk4T2EydFg0N3dhQVZhWW9McmhBS2ZKcG13enZTS2dKckUyelpNck5rUHZ6U3VrN281NFM0N3UyN3IxRG53cjlWYmxYRENLR00?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-8da53c54c28619",
       "type": "event",
       "category": [
         "正在爆",
@@ -1728,21 +1024,104 @@
       ],
       "hot": 95,
       "create": 93,
-      "time": 67,
+      "time": 29,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:44",
+      "eventDate": "12月30日 15:07",
       "status": "公开新闻源已采集",
       "brands": [
-        "汽车行业"
+        "日产"
       ],
       "models": [],
-      "title": "铂智7重大缺陷事件最新进展：三次召回超21万辆，核心参数配置与选购FAQ全解析",
-      "summary": "新浪网于12月29日 14:44发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "日产北美召回19.67万辆：倒车影像会间歇性没画面",
+      "summary": "汽车之家于12月30日 15:07发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 15:07",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 15:07",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WaGlNTDFNbjJLeU9YMFFVVlhmZ3lYd0lYNy03V2tXUXZieTZpT3hFOHo1NmpkbW5FX1JGbUFjUEJwRzc2cXFmZ3FXZ00yZHpwNXNRb3BKcTZ2WXlqdW5pVVhiLXdQT0N3WkU4?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-2a5c2108be2538",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 33,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 15:03",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "智界"
+      ],
+      "models": [
+        "V9"
+      ],
+      "title": "38.98万起的智界V9：增程四款怎么选",
+      "summary": "汽车之家于12月30日 15:03发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 15:03",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 15:03",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hOXpaVXAzV3JqenI1R28ySDlmREkyNVBfUkJtdV9DX0ZMNkRRNmVCNTFIM0U0S0JtMlpaY19hSXZNY29kX2I3am5PSTEtV05oYk5LNk0tMG11djQ?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-d3f359511d59f8",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 43,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:53",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "岚图"
+      ],
+      "models": [
+        "EV 202"
+      ],
+      "title": "岚图梦家EV 2025款续航实测打几折？650km标称真实能跑多少？3个维度说透+FAQ",
+      "summary": "新浪网于12月30日 14:53发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：新浪网",
-        "发布时间：12月29日 14:44",
+        "发布时间：12月30日 14:53",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -1752,37 +1131,37 @@
       "sources": [
         {
           "name": "新浪网",
-          "publishedAt": "12月29日 14:44",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZZm1hVUN4SU9vQ3NBeE1UU21mb3dsMlEyTzJfbmJUaEZpZFBiOUlVcGJjV0hweGtLS1pCcGZTcENCVnhDS1N3d2ZFWFJ4UTZsM1VGNDBFX0ZKNnVneWFZ?oc=5"
+          "publishedAt": "12月30日 14:53",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBUHZySkVLTUpaV1ZIeFBOUFhiTm56cmJBVS15bENzYWFqbTgwX2FNUEpqRTc1czZEMG5jZlJKN0Z4a3dDa0d1RVprSjl2cGZvdzY3OHA0SVJYM0djc0Zn?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-2b1d315c84ff6e",
+      "id": "news-0c10aeaa38aaae",
       "type": "event",
       "category": [
         "正在爆",
-        "行业数据"
+        "补能与续航"
       ],
       "hot": 95,
       "create": 93,
-      "time": 69,
+      "time": 43,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:43",
+      "eventDate": "12月30日 14:53",
       "status": "公开新闻源已采集",
       "brands": [
-        "零跑"
+        "别克"
       ],
       "models": [],
-      "title": "零跑汽车年销量突破百万辆2027年计划冲刺140万辆",
-      "summary": "财新于12月29日 14:43发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 财新",
+      "title": "别克至境世家2027款插混续航402km，36.99万起值得买吗？3个维度说清+FAQ",
+      "summary": "新浪网于12月30日 14:53发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：财新",
-        "发布时间：12月29日 14:43",
+        "来源：新浪网",
+        "发布时间：12月30日 14:53",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -1791,37 +1170,238 @@
       ],
       "sources": [
         {
-          "name": "财新",
-          "publishedAt": "12月29日 14:43",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RekpYTUQ3dEx5d2ZrTjFmODByeGM1OHpYNzlkc1ZtQVVEN1Y0TFV0Qlp1d0p4RFdhb1lKal9Pc01hQmRkdkZGSUtqRURkMEtpa0dkbTQwMXZmODU2cFY1MUliMng?oc=5"
+          "name": "新浪网",
+          "publishedAt": "12月30日 14:53",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5N3FXenZZcW1sX0hDWk9JVUpXc01HcExydHE3dlk5dnJVZU85NHZLN0JuNXVPdDRYRmVTMTdFRzh0dlJISGtvVnpQdWZrZGFFSHZqYjBmdGpqM09qM3h3?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-eca95e968d654b",
+      "id": "news-84f227d288b034",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 43,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:53",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "享界"
+      ],
+      "models": [
+        "V8"
+      ],
+      "title": "享界V8二手行情崩了吗？准新车折价3-5万到底该花多少钱+FAQ",
+      "summary": "新浪网于12月30日 14:53发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 14:53",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 14:53",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFOUQ1ZWstMzlhcVpSNWNVdDhYTWh1cmZfamFtSGFSamRvY3V3VHA2MC1KRFgtQ0JRRTdVQU5QTENXc19tRG00aW1LQmk4T0g4aGhnRzlHYklIUlloa2FZ?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-027223c7859704",
       "type": "event",
       "category": [
         "正在爆"
       ],
       "hot": 95,
       "create": 93,
-      "time": 70,
+      "time": 50,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:42",
+      "eventDate": "12月30日 14:46",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "定了！2027汽车补贴继续加码，尽全力“救”市",
+      "summary": "汽车公社于12月30日 14:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车公社",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车公社",
+        "发布时间：12月30日 14:46",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车公社",
+          "publishedAt": "12月30日 14:46",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmpEeGlEVGVQaXhPQ0lhTkdmQnlENEk1LVJ3SnNJQzA5Q0g0eDBidi02UVFRLURIQ0xmaEFxaThZcXdyc2s4czhESTNTaGxtM2NmX0E4cnhiZTgwY0xWdUllcmhNSkQ1ZUNwalpCdzNEbXRyejZpeXh6c0U1eFZjNDJMQzJxUVVwYm5BQg?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-f5e922e71952f7",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 54,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:42",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "全球第三的车企，车卖不动了",
+      "summary": "汽车之家于12月30日 14:42发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:42",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:42",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ScWdfbVRUMTQ4WExXVFFiRGVhTV9KR3A3eUZLbjdIc1dXLVJaQkoyT3kwOXJXOGlYUjREdWNjUzFweXFQVjcwWDN6UXZNVTVHYmJkUVRoMGdHckU?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-73a8592147d2a8",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 54,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:42",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "吉利"
+      ],
+      "models": [],
+      "title": "“量价利齐升”，吉利汽车2026年的高质量发展和别家不一样",
+      "summary": "汽车之家于12月30日 14:42发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:42",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:42",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vYnVoR2hrMHBxanc1LWhQS1VBeGtJaXJtX0lKU3RvSGhvbl9oWmNOTlVLa3k5Wm80N25qeS1Sc2V1UjdWcjF6VHg0UDVabjhhSmlEcFRDSmxrR0k?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-ab4be69393d754",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 55,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:40",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "智己"
+      ],
+      "models": [
+        "LS6"
+      ],
+      "title": "智己LS6增程版1月7日上市，全系标配线控底盘",
+      "summary": "汽车之家于12月30日 14:40发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:40",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:40",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KNU42N0U0SHNtRXozY1h2bnVWZDcycW9uY3Voc1Z2c0hDTmp5N0owUnRwS2xxLTlRT3RKUG91VGVabXlFS1FZQ0lNSmlCUmJFZGVTOERYSkV6LTA?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-a9b9fe188f8b49",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 62,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:34",
       "status": "公开新闻源已采集",
       "brands": [
         "小鹏"
       ],
       "models": [],
-      "title": "何小鹏称进入“2C+2B”商业模式，车企为何都在抢做技术供应商？",
-      "summary": "ThePaper.cn于12月29日 14:42发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · ThePaper.cn",
+      "title": "明年国补哪家车企占便宜最多？外资点名小鹏",
+      "summary": "汽车之家于12月30日 14:34发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：ThePaper.cn",
-        "发布时间：12月29日 14:42",
+        "来源：汽车之家",
+        "发布时间：12月30日 14:34",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -1830,39 +1410,157 @@
       ],
       "sources": [
         {
-          "name": "ThePaper.cn",
-          "publishedAt": "12月29日 14:42",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mY1ZKNHJ6c1hWV0oteVJwVFREbUVKMHdjcGFMa28wVGFob0tLZmttZ2I5b1VhS3dHRWR6cmZIbGxKbTRQcTZwdDJ6QldMdHNqc0tEZzVEVXdsRnBYdkh3Qw?oc=5"
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:34",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CU25SQkdJVjNkb1ZiS19IQklCRGUxaEN2NHZNTTk1MUNVaURqNVhITGdURE13NFRfVEtONDBlSVljbGgxQjZXZ2ZfSEoteHB1dS1QcWNfMkk0NnM?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-e5640fe125e954",
+      "id": "news-b018a88630395b",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 64,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:32",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "老小区充电难停车挤，宏光MINIEV和四车实测差异有多大？",
+      "summary": "汽车之家于12月30日 14:32发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:32",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:32",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFLWhKOThjZVFWSUgyZUpReW56X193WDlqUnBJei1EZXJkelYyMHUtSGxuSlhZdW94cElnQnI1R1duMDZVT3h6dEV4ZENsUGJuYnBlX2JkdHJ6aHBlT0VTU2tPZDBtYU1weVJ3?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-87d44eaca1fe88",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 66,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:30",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "星光730 EV真实续航实测多少公里？深度解析+全场景续航数据与FAQ",
+      "summary": "新浪网于12月30日 14:30发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 14:30",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 14:30",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sOFBQSDVBR1FFWGVRa1pxaDdEb2tMQlFLSnh3ZVNrdk1RLXg4V2J1ZkZMV2JaQzl1RHhLZEYwVkN3Qk9FWGl5TWVkdUhRcnlPdTRKSTRJODd4V3l5aTJPdm9iYk9wNUFEQ0h6MVJfN2p6dw?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-51851bd91d5438",
       "type": "event",
       "category": [
         "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 68,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:28",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "15-20万长途自驾车推荐哪款好？油车/混动/插混三条路线说透+FAQ",
+      "summary": "新浪网于12月30日 14:28发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 14:28",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 14:28",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CYkxhWTgwd1U2dkFIdnhPQ3BrRllxQmNobDhOU3NRUnVKczNjMFV0QWNUd1JTbkhveTVlSkdESm0xREk5bjBrcm5VMFJHQWV2bVBuR0JleWRjQ3FPbU9CcU9udHY1cHNxNERseU9XVVFldw?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-fbbfbab602466b",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
       ],
       "hot": 95,
       "create": 93,
       "time": 71,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:41",
+      "eventDate": "12月30日 14:25",
       "status": "公开新闻源已采集",
       "brands": [
-        "小鹏"
+        "奇瑞"
       ],
-      "models": [
-        "小鹏P7"
-      ],
-      "title": "【视频】用全新配色小鹏P7煮帝王蟹是什么体验？",
-      "summary": "汽车之家于12月29日 14:41发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "models": [],
+      "title": "奇瑞新车上市，6.99万元起",
+      "summary": "汽车之家于12月30日 14:25发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 汽车之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：汽车之家",
-        "发布时间：12月29日 14:41",
+        "发布时间：12月30日 14:25",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -1872,197 +1570,317 @@
       "sources": [
         {
           "name": "汽车之家",
-          "publishedAt": "12月29日 14:41",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhaTFWTnFHbUE5ZkRIak9CaTdWQkMwQ1gyYXBzSE0zTmxjUHJBTGpGd2tCM0hSdDVZVVFzXzhwS284bFpObnhHUGVrUk5XZE16NTZFdVJNTkdfenc?oc=5"
+          "publishedAt": "12月30日 14:25",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zbGlTNGFreFh6clFrYzN2U3hKZFlCN1hqNTFMU1FSc0VBVURTNHdCY3NGTUN3MHFybnFMaXlObWJoLUVwakJCcE9Bdm1oY21rN0dZRHJ6TnhsYjA?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-a11ae99eb4b8f4",
+      "id": "news-20836ac17ace3c",
       "type": "event",
       "category": [
         "正在爆",
         "新车情报"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 71,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:25",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "换代在即！5款重磅新车或2027年一季度上市",
+      "summary": "汽车之家于12月30日 14:25发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:25",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:25",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45UlhPNi0td245SEN2YWV4RTJrRlRtZVJ6NDVna0ZMeUhWbVppVWJRSDJQNG01RXdWcE9fbU1rOTlLQzVfU18ySDVQYVVfaEd6cVdrVTFiZFN2dEU?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-f335630751742b",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 75,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:20",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "特斯拉"
+      ],
+      "models": [],
+      "title": "【图】特斯拉2027年1月购车权益出炉 叠加多项现金优惠 首付仅3.99万起",
+      "summary": "汽车之家于12月30日 14:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:20",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:20",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZnBCWk1YRi1Oc0xVeDltUk1BaFgyV0d0c3ZhTEE0Y1VZMTZHbThXTkxWRkFDUDJfRmtNdUgzOC1pblY3X1kxX24wMkthb2lDVFlKMmFZaUE4UjFmOE9HR3NB?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-53c2e57a3b6549",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 79,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:16",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "15万级三车差3万，91度电池多出的245km续航，值在哪",
+      "summary": "汽车之家于12月30日 14:16发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:16",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:16",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCQ21iSlVOOEtaNDlyZm80T1phUXhSWWt2bVluZUJsVHJSNlFGY1lUZXg2NjFhcllURGpOWEtuS1pYY25nTUlvZzgxaVotRE45b2pRTzk1eWY5dlk?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-0e18216f140e5a",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 81,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:14",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "上海将加快推动自动驾驶汽车应用",
+      "summary": "汽车之家于12月30日 14:14发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:14",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:14",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMbGxQOENXb0xmRFMxZTdWMVZWOFN3LU5xRGpRcEZpT1hFeGlIMkdPOG1iRTczcFVsSWZHREJ0elp2dE5sb3dNbC1Uci1hT1VkcVdwcFgtMFl4ejg?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-a5592264456dc6",
+      "type": "event",
+      "category": [
+        "正在爆"
       ],
       "hot": 95,
       "create": 93,
       "time": 83,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:29",
+      "eventDate": "12月30日 14:13",
       "status": "公开新闻源已采集",
       "brands": [
-        "长安"
-      ],
-      "models": [],
-      "title": "长安大空间掀背新车，9万级起混动/2.0T！",
-      "summary": "汽车之家于12月29日 14:29发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 14:29",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 14:29",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxZDBCVXpZWVFKdzRrLUxTWU9tOHNncEtxanBER1pucnhzdnd1bHN3M0tVd3ZBbndsWXhKUU82ejZHQWtXMXFlNEhRajNXUF91VDlUYlpuSjJocFU?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-114af65aa9aacb",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "智能驾驶"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 87,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 14:25",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "理想"
-      ],
-      "models": [],
-      "title": "理想智驾原负责人郎咸朋加盟新石器，出任技术合伙人",
-      "summary": "新浪网于12月29日 14:25发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 14:25",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 14:25",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GZG1QY3N6YW9tcFRBVW5uSW5FQWI4VXRrTkRlOGI3aDI2VDY0UzBUUXlLMjdQS2ZVTEJrbDY2ZFhRQlR0aU9SVTEtZ0ZZZFk4bEpMQ1ltcG85YWY5M3hYZnRfN0oza1gyZ1NSQTRtMG8?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-6b57946bc7a770",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 89,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 14:23",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "30万级带冰箱彩电大沙发的SUV有哪些",
-      "summary": "驱动之家于12月29日 14:23发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 驱动之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：驱动之家",
-        "发布时间：12月29日 14:23",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "驱动之家",
-          "publishedAt": "12月29日 14:23",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhREp2QzFDLWlueno0djJQdVFlR2paLUtrX092STBzN1NaRUdKNFVmZVZnNlFoYXNWTjFxUWZKU3BSZ2RtR2Z4R1lVM3o4N3lvcDdEZTBWX0k?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-d413653b48c4bc",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 95,
-      "create": 93,
-      "time": 90,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 14:22",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "大众"
-      ],
-      "models": [],
-      "title": "从一份书单到一辆车：透视大众汽车的价值坚守- 中国金融信息网",
-      "summary": "中国金融信息网于12月29日 14:22发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 中国金融信息网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：中国金融信息网",
-        "发布时间：12月29日 14:22",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "中国金融信息网",
-          "publishedAt": "12月29日 14:22",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53SUlNcFVTYndvUmhPYUV6T1A0UWdkb3RFNnZkOGZiRVZzTkw4ZjhJUFhteUlFai14RGZYNlRzQWk1OEpvQWVEbWs3N0x2eTZ0WjhzVEFzV2pBMmluZ3FCWThVY3lpazQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-021403e9ebf96e",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 93,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 14:19",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
+        "零跑"
       ],
       "models": [
-        "CS75"
+        "T03"
       ],
-      "title": "CS75混动今日上市，老SUV的价差在哪",
-      "summary": "汽车之家于12月29日 14:19发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "零跑T03二手2万左右能买到吗？行情/通病/避坑全说清+FAQ",
+      "summary": "新浪网于12月30日 14:13发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 14:13",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 14:13",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WRjI2ZWFDYldSRnV6YXhrT1FUVWZOUGxqTGhQNUY4alQwTGlzNFEybEVsU19oazF5Zmt3bE5OYUg2NzNtNzYyTnFRMGlFanNxdllVLVhhRVp1akdjQkxj?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-3dba2291692b3c",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 83,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:13",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "星光730 EV纯电版值得买吗？500km续航+快充20分钟，家用大7座纯电MPV值不值+FAQ",
+      "summary": "新浪网于12月30日 14:13发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 14:13",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 14:13",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zZlI0T0JLY1Nfc1dfXzlHRTI0TExoYnlLb3VpMFJ5dmVpZGRJWGRtbHhiVDBBbzU1bmlnZ0xSNGJLbEhqUWduNzJJM29DQTBhdElGNTFUeFBnRld0eGFz?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-7eb7285ff90bf7",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 84,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:12",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "比亚迪"
+      ],
+      "models": [],
+      "title": "港股汽车股持续走高 比亚迪股份涨近7%",
+      "summary": "大河财立方于12月30日 14:12发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 大河财立方",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：大河财立方",
+        "发布时间：12月30日 14:12",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "大河财立方",
+          "publishedAt": "12月30日 14:12",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91YTVJNE1CeENFZEF4dGNVTTdpWUs3eGpQWWFzS0VfWm83ajFEQVUyX3JpTFEwajVGRVZFV0xfRGpJNndvNEl3clBtT0R0SGhFWDc0?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-d49840a5ff0a75",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 85,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:11",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "智己"
+      ],
+      "models": [
+        "LS6"
+      ],
+      "title": "智己LS6增程版定档，20万级配线控底盘",
+      "summary": "汽车之家于12月30日 14:11发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 汽车之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：汽车之家",
-        "发布时间：12月29日 14:19",
+        "发布时间：12月30日 14:11",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2072,36 +1890,120 @@
       "sources": [
         {
           "name": "汽车之家",
-          "publishedAt": "12月29日 14:19",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xRU84SERhS3lxdk1WbFh6Qm84MXVZazB1YVJqRTVrSERzS2ZHUWdOVXlwNzJSNmUzNzBkN0xxWFptOFZvNERwLTFlaHJFd3BnRk5zVDE1OG4tTGs?oc=5"
+          "publishedAt": "12月30日 14:11",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Z2VaajZpZ1V3SW9waS1JUDlZdjREWk1BU0xUWlAySWZySThNbVJld3dzTk1vdXh1SXVZS1d5R1VBNzdrSnRXUnhRNFp3YmFSUjZmdWpRaGcwQzA?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-76f5aa4dae5775",
+      "id": "news-e8abd6e4b055e0",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 91,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 14:05",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "零跑",
+        "宝骏"
+      ],
+      "models": [
+        "A10"
+      ],
+      "title": "每天通勤40km，零跑A10和宝骏悦也Plus充电频次差多少？",
+      "summary": "汽车之家于12月30日 14:05发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 14:05",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 14:05",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94WkhtbGVIVGJPYVQyUC1kV3NLLWJTQjJBVWk2QUlPZ0Y0dWV4SHhqQ3Z0SzZvMHBsOW1wLW1aUW0tMnlCdUlDb2FwajEyeUdJT2UwLXNVNlp2YlU?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-7cd1bc3a209504",
       "type": "event",
       "category": [
         "正在爆"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 98,
+      "hot": 95,
+      "create": 93,
+      "time": 92,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:14",
+      "eventDate": "12月30日 14:04",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "凯迪拉克"
+      ],
+      "models": [
+        "XT5"
+      ],
+      "title": "凯迪拉克XT5 PHEV三款怎么选？Air、Pro、Pro Max配置差异与保值逻辑一次讲清+FAQ",
+      "summary": "新浪网于12月30日 14:04发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 14:04",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 14:04",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YZWU2dlRmNW1QZ0Z1VndNbDBZNXJjNVp3MWJFcHZyRTAxZjlrbG9fTE45TXU2V1VsZ1FMUVltZnVfRWNNaUFUTUtoMC1QNXdlQ2o2ZXg5RDZVeEpoanE3OENXSEExbVlKeTUybHc0Tkk4dw?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-5cd69d397dfcee",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 95,
+      "create": 93,
+      "time": 101,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:54",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
       "models": [],
-      "title": "【券商聚焦】爱建证券：汽车行业强于大市 关注智能化与出海龙头",
-      "summary": "富途牛牛于12月29日 14:14发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 富途牛牛",
+      "title": "铃木汽车还是没有绕开“中国造”！",
+      "summary": "汽车之家于12月30日 13:54发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：富途牛牛",
-        "发布时间：12月29日 14:14",
+        "来源：汽车之家",
+        "发布时间：12月30日 13:54",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2110,160 +2012,44 @@
       ],
       "sources": [
         {
-          "name": "富途牛牛",
-          "publishedAt": "12月29日 14:14",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOFNKRDVORDl1eWdac0NMZHhHYUtSdFM3U2JWMExFQzNjTC1RcUl6TkI5dVRIYnF2Y01JR1puU1lSV19IVzJGbkNPMXgyVGduRUtqRW5NY0RERmNpYmhYX2VUXzVLMVdnSzdpckhQMW44a1ZiUkI2WmlrUUhCTXF6enBIRDd4NzlrVXBnRDVDeUhhU1QxM0kxNUZyTFltaEc0RkFYMEt0ZkxLMFVidFZ2dngwZzlGV3VCaGFFUzVRMA?oc=5"
+          "name": "汽车之家",
+          "publishedAt": "12月30日 13:54",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PUUtiQk1CVlpoRl9TZzNlS2lXbExYakNkTjRaeHdHYmdQbFZsRVVPOTlTc00xaEZDVWFhMDdZM28xckRyQnpCNnhxMG1QVTh0aFZVRk40R0h0elk?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-b0806e9e440f1e",
+      "id": "news-fbf88a5ccfca48",
       "type": "event",
       "category": [
         "正在爆",
-        "新车情报"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 99,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 14:13",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "奇瑞"
-      ],
-      "models": [],
-      "title": "发布会先演短剧再报参数，这台车好像更懂接送孩子|艾瑞泽7|奇瑞|家庭短剧_新浪新闻",
-      "summary": "新浪网于12月29日 14:13发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 14:13",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 14:13",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ba3BmdkZvNGtuZjRnUnFLOWJSRVpEUW1kSWwxdkROZ3EwVlRsZ1N3SXNpQWFkUkY0R09NUGRQeEhuVjRQV0FaVmhDNnNVek1mSGk4UFpLM0tiNVNldVZlUlpZNA?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-87a737b32396d6",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 101,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 14:11",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "奇瑞"
-      ],
-      "models": [],
-      "title": "奇瑞全新艾瑞泽7复活上市，6.99万起值不值得买？3个维度说清+FAQ",
-      "summary": "新浪网于12月29日 14:11发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 14:11",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 14:11",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dFBYN1dmTG5Md3RyTkJwLXdyT0pRSTBfX01teG1EQm1pOEtkVVRhZjJYQ0VGX0U5WHQ2dlpkRDFFMFhsQmZTYkJMRFNsMS1hcWFORHdYUW03Q0t2V1Q4?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-2bb90602e19e81",
-      "type": "event",
-      "category": [
-        "正在爆"
+        "车辆安全",
+        "政策动态"
       ],
       "hot": 94,
       "create": 92,
       "time": 102,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:10",
+      "eventDate": "12月30日 13:54",
       "status": "公开新闻源已采集",
       "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "明年车船税要交了，插混旧车怎么算账",
-      "summary": "汽车之家于12月29日 14:10发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 14:10",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 14:10",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91dlRjX1ZMemE1YjFKTWtaV1BZRlRIN2VSeldxOHdiR0tKbks0b2s3YUdnQi1mRmJlYXU3WTdfZ3lRMVNJMHVJajZvdFN0TVpqTWJYV0hhbXdENFU?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-502c62b44df365",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报",
-        "补能与续航"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 106,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 14:06",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "小鹏"
+        "特斯拉"
       ],
       "models": [
-        "L05"
+        "Model S",
+        "Model X",
+        "Model 3",
+        "Model Y"
       ],
-      "title": "三车横评刚上市纯电大五座：小鹏MONA L05用635km续航、87%得房率与13.98万起交出答卷",
-      "summary": "新浪网于12月29日 14:06发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "#特斯拉门把手调查升级#美国NHTSA升级特斯拉电子门把手问题调查，涉及约370万辆车，召回概率大幅上升。 这次调查覆盖美国市面上几乎全部配备电子门把手、没有外置机械紧急开启装置的车型：Model S、Model X、Model 3、Model Y、Cybertruck。监管机构已经",
+      "summary": "新浪网于12月30日 13:54发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：新浪网",
-        "发布时间：12月29日 14:06",
+        "发布时间：12月30日 13:54",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2273,15 +2059,506 @@
       "sources": [
         {
           "name": "新浪网",
-          "publishedAt": "12月29日 14:06",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tMWtIQ29KM0szWjFtSHg5cXFZWEV2cVdNTDhtZUxTTFprUzEtS2EwbG45QUI3aGtheUYyQTZJeFVBYXlJaEE4WUhUZ1V2RVlpUGtGbDZrbWtycGhRUzlF?oc=5"
+          "publishedAt": "12月30日 13:54",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45NGU2ZkpxM0o3Mm1RTVpyelZONjY2UjBYZGY2bVY1T21sOUtyZTJoMWZ1dlhqMzVEbW1sWHV1YklBWmhwQXdmTEtoQUduTi1XcVVDNDZVeVAxd3dVeVU3aXk0QQ?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-04c03e8c98b3be",
+      "id": "news-1cc4849ff4a431",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 103,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:53",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "零跑"
+      ],
+      "models": [
+        "B01"
+      ],
+      "title": "零跑B01 650悦享版电池到底行不行？宁德时代67.1度+19分钟快充，3个维度说透+FAQ",
+      "summary": "新浪网于12月30日 13:53发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 13:53",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:53",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90STZLRmhjSDJkTEJmVmNyVUFqN1lfcktPMXNDV19NS0ozaVdfaVRVRzJHaDhJaklFMnRkQ2lDOHdpUHpTbVJVOTBmZUg5dV9sd2F3Ylh1YmxuQmIxMktr?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-0d177c81be04ef",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 103,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:53",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [
+        "S 525"
+      ],
+      "title": "缤果S 525km续航版值得买吗？8.98万续航破500的3个真相+FAQ",
+      "summary": "新浪网于12月30日 13:53发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 13:53",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:53",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92ZEVheF9CNFh4T1U4dkxkTXpkSk9EM3BsaTFCc1Bod29YTk5rWjZzN0RWNmdLa3lrSUpVa2pldWhaYm1rQzctU3IxTldYV3QwaUYzRGJLNVE2MUhlVmZv?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-ec6509179ec4c1",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 103,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:53",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "零跑"
+      ],
+      "models": [
+        "B01"
+      ],
+      "title": "零跑B01 2027款纯电版电池怎么样？3个维度说清值不值得买+FAQ",
+      "summary": "新浪网于12月30日 13:53发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 13:53",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:53",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02dWhOeWpyZzlKaFEyU2dlNjdmcEZVOXBlWDQyaXRudUtFSWNlWWVKNzNRTmlGSXluNjBjRFhzNjdER1U4a0hVU3d4SnJWRUg2RFhLeU11YWl0NFVzNEhV?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-572de704172bea",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 103,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:52",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "岚图"
+      ],
+      "models": [],
+      "title": "岚图梦想家PHEV真实测评：大MPV的加速与省油能兼得吗？+FAQ",
+      "summary": "新浪网于12月30日 13:52发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 13:52",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:52",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56dzBXSTVOd09HY0l2ckZQYlVaT1B2dGs4blpwYmhXaHVwb0t0LXlBRHBNdGZ5SGEwdTFqUWl0NFVrTWp0REg4WWJscUUtTURIZTc4ZEptNEhIVnE0eTVYZDNUSVQ5UExlTnBreEJaOUxBdw?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-3460bca0485049",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "补能与续航"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 109,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:47",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "660km续航通勤不充电，ID.AURA和铂智3X差在哪？",
+      "summary": "汽车之家于12月30日 13:47发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 13:47",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 13:47",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdW5zb2s1SVB1N0JLVW15V1VlZHc0MjRjTlpjU1Z1YjBmdDN6OWlBbWhPZXlvalJiWFBKZ01ETXNqcm9pN0tTM21Qb1NhZVRwT3Y0NXZ6d3IzMkE?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-53c46195f638c7",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 110,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:46",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "智己"
+      ],
+      "models": [
+        "LS6"
+      ],
+      "title": "【网通社快报】智己汽车宣布全新一代智己LS6NEO超级增程将于2027年1月7日上市",
+      "summary": "凤凰网于12月30日 13:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 凤凰网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：凤凰网",
+        "发布时间：12月30日 13:46",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "凤凰网",
+          "publishedAt": "12月30日 13:46",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XTzZ2MFR5V04wbnNxSndJejZreUhCbkxKUnVrLVBEZjBvdG1nRG91UDd4YmdtbXhCTnZVN0VhYXNRYkRYN2pEaFU4RHA?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-d2e95700e59391",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶",
+        "车辆安全"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 115,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:41",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "2026年30万级二胎家庭怎么挑？10款新款大六座SUV智驾与安全横评，全家出游与家用商务都有答案",
+      "summary": "新浪网于12月30日 13:41发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 13:41",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:41",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rSGQwX2VnYXloMmc5OGlmU19pRDdFX285QldZNE81ZkhRZmd6M1ZSNzZDUE01NHZxaVQxd08wSnNFdjRUU2YxSWJSYmdlellHTWNacmdpYzRXUVduaUEw?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-0d63ec3278e8da",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶",
+        "车辆安全"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 115,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:41",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "2026年30万级二胎/全家出游大六座SUV怎么选？10款智驾与安全横评给答案",
+      "summary": "新浪网于12月30日 13:41发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 13:41",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 13:41",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uTlhHelJ0OUpUdXNwSm5BMFg4a09HZkZyTHRxOVBITEo5bTBRbHQ4MTJSdER6M1VZWTdOSVEwbTNkcVVlWHltc3pBTkc2SWdLNkpoaVByRUpPdUxBeUZ3?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-fc14efbb413102",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 121,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:35",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "腾势"
+      ],
+      "models": [],
+      "title": "跑不再只是遥不可及的梦想！腾势 Z 正式上市",
+      "summary": "汽车之家于12月30日 13:35发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 13:35",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 13:35",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tcDVGV0Z6UDd3Uk9ydHF4YmJYS0d3ekpVSFZKakdNaFBaai1UVXFUblV5OV81eVNxNXBBbnlSVDhBa2loMzk5TnNPTFY0bXA4TV84bXRPY3hKSm8?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-f8e0d257663bdd",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报",
+        "行业数据"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 132,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:24",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "历时三年/迈入规模化发展新阶段iCAR国内市场累计下线突破20万台_新车上市",
+      "summary": "中金在线于12月30日 13:24发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 中金在线",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：中金在线",
+        "发布时间：12月30日 13:24",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "中金在线",
+          "publishedAt": "12月30日 13:24",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mWTFxRWFOSjk1T3JvVGt3dFgxaXBoTXVRRENKZ0Y5VmRaajB2dnd6YXB6LWhDNEtFdzZtbElNMU9JWE5FQ2Vqakd6T1IzTDVaWlZmb0xTUnZ0aERqVmM2T1AtRi1FWkJpM2d5TVlR?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-3bc978241aba9b",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 132,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:24",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [
+        "R05"
+      ],
+      "title": "里程碑时刻东安动力新能源汽车专用转子发动机R05DE点火成功_新车上市",
+      "summary": "中金在线于12月30日 13:24发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 中金在线",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：中金在线",
+        "发布时间：12月30日 13:24",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "中金在线",
+          "publishedAt": "12月30日 13:24",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGZ09JSXVYODZ2MFlZd0JmcVJnQ3NOZm0yTnJndFBGTFBlaFFRTjFEcDd3YmUwaHRobHhPYzJqODZjV0RVV1paTVlmLU41QjNTQkVNSk96ODB6OThhSU0zVmF1Tl9zbDd0UW92WkhB?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-c94e9fe085a87a",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 135,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:20",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "2027年汽车国补细则出炉 燃油车退出 新购新能源车最高补1.3万",
+      "summary": "www.itsdw.cn于12月30日 13:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · www.itsdw.cn",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：www.itsdw.cn",
+        "发布时间：12月30日 13:20",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "www.itsdw.cn",
+          "publishedAt": "12月30日 13:20",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01LU9RWWpNNkUybWFtdnJyenhPUl9xVEZTVGJuajZzOWw0SVJXdDB1SnB4LXJrOFdLUDBiVlpKN0VNVzlqQVVxZ2dGR18?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-6a4ee229630e31",
       "type": "event",
       "category": [
         "正在爆",
@@ -2289,21 +2566,21 @@
       ],
       "hot": 94,
       "create": 92,
-      "time": 108,
+      "time": 139,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 14:04",
+      "eventDate": "12月30日 13:17",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
       "models": [],
-      "title": "上海将加快推进自动驾驶汽车应用，支持无驾驶车智能出租车和公交",
-      "summary": "汽车之家于12月29日 14:04发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "元旦起，辅助驾驶有了强制底线，隐藏门把手将退场……",
+      "summary": "汽车之家于12月30日 13:17发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 汽车之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：汽车之家",
-        "发布时间：12月29日 14:04",
+        "发布时间：12月30日 13:17",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2313,15 +2590,94 @@
       "sources": [
         {
           "name": "汽车之家",
-          "publishedAt": "12月29日 14:04",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04bXRwUkpVOTQyTmk2TWwxRVUwYVhvbXBpemtobnNCMzRodjl5WGZMV3FCeVhtR2FxZVFhUEhwcVlaUEJ3cEZVbHhhamRqX1hsNnJ0OFQ1QmQ2N0U?oc=5"
+          "publishedAt": "12月30日 13:17",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FUnVjd01iSFBfVkQza1dlb0JaUkJvQWJnV19sTHVQOWZUTWRiOW90MnhJYUJjUzQtNm85dU5jaDdfbG1sUUp3MUtoNW44QnUxRWhHU0g3OUJpUkFwb2drNktFckNqWHdpSXpz?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-d668111e240107",
+      "id": "news-a3793188f89b81",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 139,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:17",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "车船税15年来首次大调 插混增程车不再免征 纯电私家车不受影响",
+      "summary": "汽车之家于12月30日 13:17发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 13:17",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 13:17",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wdjd4MG5VRzBXNUZfcEpIRlVxcDdGLUhuOWEwV1pGRkhQWDRMZzNEc1g5emx6RTJLbVJEYmJkb3lvWU94T2VvbWJvM0NrczRDMlV6MURjWkhVbTg?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-fb6537d0daa219",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 141,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 13:14",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "能帮助汽车公司卖车的智驾，能否独自撑起一门生意？",
+      "summary": "Jiemian.com于12月30日 13:14发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · Jiemian.com",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：Jiemian.com",
+        "发布时间：12月30日 13:14",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "Jiemian.com",
+          "publishedAt": "12月30日 13:14",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pcXZmNFF1R29xV1QxVHpuQ2RQdGhNbFZSTjFOTjVmaFQwcHNSdVhRbVFPQmNfUDhOMWtVS3B0Y2pRVmF4Um1ncjF1ODF2MDBvWFVKTVRJNTI?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-5df0917bbf52ac",
       "type": "event",
       "category": [
         "正在爆",
@@ -2329,62 +2685,21 @@
       ],
       "hot": 94,
       "create": 92,
-      "time": 113,
+      "time": 161,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:59",
+      "eventDate": "12月30日 12:55",
       "status": "公开新闻源已采集",
       "brands": [
-        "东风"
-      ],
-      "models": [
-        "M817"
-      ],
-      "title": "东风半年六家车企换将，猛士M817改款上市期换销售负责人",
-      "summary": "汽车之家于12月29日 13:59发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 13:59",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 13:59",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56Qk9UUjBZTENqeHpUY2FqTVBMdTVjU1hHNXV2V3hzVzJzcHpLYUpDX2ROMTVZcUxPOHdyZ01vT1BUbjhOejFqbWsxUEJud3M1LUd1MU5CRGNUXzA?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-eaf7d819f86603",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 122,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:50",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
+        "长城"
       ],
       "models": [],
-      "title": "有外放电功能的车怎么选？3.3kW和6kW差距有多大？2026主流车型盘点+FAQ",
-      "summary": "新浪网于12月29日 13:50发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "长城大狗HEV混动版上市，10.59万起一箱油跑1000公里，值得买吗？+FAQ",
+      "summary": "新浪网于12月30日 12:55发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：新浪网",
-        "发布时间：12月29日 13:50",
+        "发布时间：12月30日 12:55",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2394,15 +2709,15 @@
       "sources": [
         {
           "name": "新浪网",
-          "publishedAt": "12月29日 13:50",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yRHNRVXdBYmdJVTM1WTFzRFpDUnZZMG1pNTVRcEpTY21GN2h6c0FkUWh6ZWh5RnhTQTA0djJQTlVqR1RQR2lVa05oeDN2dk94WllIZkhsOUpxU3pHaG1v?oc=5"
+          "publishedAt": "12月30日 12:55",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yMnlOMTRLQmhLN1VoX01WV3FFOTJwdXFNd3lkNm1YMVlRUVRrUEdaTWpGNVpZQXZrTWtqWDlNaGJLTWhfZWdIb3VWSnMxYjVXeHgtRHZmdnhmQWZDUTdj?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-f4ae3d4b3d8b47",
+      "id": "news-9e68b86fe67e1f",
       "type": "event",
       "category": [
         "正在爆",
@@ -2410,23 +2725,310 @@
       ],
       "hot": 94,
       "create": 92,
-      "time": 123,
+      "time": 167,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:49",
+      "eventDate": "12月30日 12:49",
       "status": "公开新闻源已采集",
       "brands": [
-        "阿维塔"
+        "腾势"
+      ],
+      "models": [],
+      "title": "【图】售53.99万元起 腾势Z正式上市 最快1.96秒破百 纽北最速量产电车",
+      "summary": "汽车之家于12月30日 12:49发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 12:49",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 12:49",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52aUh4SE9MSVJiZnZyUmtZSkFVYm41ekhRc0hmY3lhcFJyZEY4bDNTMlpMYTE2VTJaZTVyWXNUSGdQQWRPem9LMVBVQnpzTDdqWEZua21BY2JPWUZXdDF3UENB?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-ce1215529fa766",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报",
+        "行业数据"
+      ],
+      "hot": 94,
+      "create": 92,
+      "time": 169,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 12:47",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "腾势"
+      ],
+      "models": [],
+      "title": "53.99万元起！腾势Z正式上市，王力宏现身首批车主交付",
+      "summary": "汽车之家于12月30日 12:47发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 12:47",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 12:47",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NZzFCN0wwV09WbDMtZVU4UktJbmYzOEtFUlFjT1VfemcyZXo1UzBNT3ZXeV9uSFh3c1dTWklrM2VoRzBZWU1HZVg2QTBGM1pUbEhvTjcxZmtNbWM?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-ff10bd8663cda7",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 93,
+      "create": 91,
+      "time": 183,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 12:33",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "【视频】2027 车船税新规：插混/增程恢复征税，纯电乘用车继续免征！",
+      "summary": "汽车之家于12月30日 12:33发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 12:33",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 12:33",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJZDBzSGZUX09IWHJ2Y3JBYlA2N3JObWhRaTZDMTByVW03VkQ1QnlReXNBT3lRZ1R6VzlnU2RJOXZhekNWRXVkRE5IVTVWam9oR2MyVkFlaXdGN0U?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-73481b94300357",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 93,
+      "create": 91,
+      "time": 185,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 12:30",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "腾势",
+        "蔚来",
+        "问界",
+        "奔驰"
       ],
       "models": [
-        "T09"
+        "问界M9",
+        "N9",
+        "ES8"
       ],
-      "title": "阿维塔T09今晚发布：5米28六座，还带后轮转向",
-      "summary": "汽车之家于12月29日 13:49发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "预算40多万怎么选车？奔驰E级、问界M9、腾势N9、蔚来ES8等谁更值+FAQ",
+      "summary": "新浪网于12月30日 12:30发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 12:30",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 12:30",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaTNfYkd2azZYWTU3Q2Z3NmN3X2N3RHJGbjNNd3IweGN0cVMxVnFTRTBPNmoxTHVDb05kenp4VFBfRjBLS3NTQVVXc1N1TnJsbTd1blZDbWhyVG01dGF4SEdNeUFiWm5OTzF6c2g4TjFZQQ?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-020afc14c0da26",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 93,
+      "create": 91,
+      "time": 191,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 12:25",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "小鹏"
+      ],
+      "models": [],
+      "title": "何小鹏预计，三到四年内，小鹏人形机器人业务的利润将超过汽车业务。 ​",
+      "summary": "新浪网于12月30日 12:25发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 12:25",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 12:25",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85Njd4YnVyTFIybWlQMkNNMm9iZFVVU0cwYzc2MW9CMjQ3cmtfWWZ3Yl82S1VGdXVEdzlpVUtvbHlBOVZXRXVVM3BmVjFrVU9Qd3dxdXk3c1psZFhjRXpCRHVyQQ?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-1530bb2d6938e9",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶"
+      ],
+      "hot": 93,
+      "create": 91,
+      "time": 193,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 12:22",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [],
+      "title": "辅助驾驶功能“高搭载、低使用”如何破",
+      "summary": "新浪网于12月30日 12:22发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 12:22",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 12:22",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XdUIzWHRneGRsUzJQb2tUei1kQzhrellub1Y2dGMwMndBUnlxVUlUMFBXbUlFNlJ1MENaOFAtcnlpdDFXY2RId1pRcTU5a0NhMnEyaVFhOXlUckZ6SjlSaDc1X21tMVdSdzVIWm1YdHc?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-663c38f0705df8",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "智能驾驶",
+        "车辆安全"
+      ],
+      "hot": 93,
+      "create": 91,
+      "time": 220,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:56",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "汽车行业"
+      ],
+      "models": [
+        "X9"
+      ],
+      "title": "预算28万还是32万？4款新大六座SUV智驾安全怎么选：奕境X9领衔场景横评+FAQ",
+      "summary": "新浪网于12月30日 11:56发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新浪网",
+        "发布时间：12月30日 11:56",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新浪网",
+          "publishedAt": "12月30日 11:56",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4WDVkU3BhN2Q5RnEyaVYyWFY5cF96ajJOQ01rYUVELTV3bXFDbE5TTmJ5TndhRExISkNocm9mMjNMQmFLckRuakc1X3RsMlhrckZQWHlnUUs0YVZUY0Vv?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-4886e8fcc68a03",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 93,
+      "create": 91,
+      "time": 221,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:54",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "广汽"
+      ],
+      "models": [
+        "A800"
+      ],
+      "title": "昊铂A800月销仅23辆 广汽高端车卖不动",
+      "summary": "汽车之家于12月30日 11:54发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 汽车之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：汽车之家",
-        "发布时间：12月29日 13:49",
+        "发布时间：12月30日 11:54",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2436,36 +3038,37 @@
       "sources": [
         {
           "name": "汽车之家",
-          "publishedAt": "12月29日 13:49",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnazZubmh1X0hObTRrV2lTdmlIM3cyTWdUNFlrVFltR09Ed3ZzZnMzbGJBcXpzbU4tODEtOWFaQXBaUnRabjNWOXdILXM2X2hRX0U4LTBtX01YTE0?oc=5"
+          "publishedAt": "12月30日 11:54",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZ3JHa2U2c1RSSjg1SThtRmNxRGptTzhDQkNsanZHYzQ0dEd2bnFWLXkxX3E2UzQ0Q1QxTWJHN2ZhLWV5VWp2UmltSm1MQV9qSTd4VnFLYjhBT2M?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-dcd25aa3981b78",
+      "id": "news-044b1513a1e5c3",
       "type": "event",
       "category": [
-        "正在爆"
+        "正在爆",
+        "补能与续航"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 125,
+      "hot": 92,
+      "create": 90,
+      "time": 228,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:46",
+      "eventDate": "12月30日 11:48",
       "status": "公开新闻源已采集",
       "brands": [
-        "宝马"
+        "汽车行业"
       ],
       "models": [],
-      "title": "买宝马7系的人，为什么还喜欢自己开车？",
-      "summary": "汽车之家于12月29日 13:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "2026综合续航过1000公里大型SUV推荐：六座油电SUV看纯电与补能",
+      "summary": "汽车之家于12月30日 11:48发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 汽车之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：汽车之家",
-        "发布时间：12月29日 13:46",
+        "发布时间：12月30日 11:48",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2475,36 +3078,75 @@
       "sources": [
         {
           "name": "汽车之家",
-          "publishedAt": "12月29日 13:46",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DOXlNbkpndnp4Y1Qwckl6N01wRWlqaDgtMTRDRDVncy1yYkJTOGJVSzBiQTdodEVVaWxLVHhXdjZvSHFvUlMzT0IxamFUdzFkS2NlZTFlc0NWaDQ?oc=5"
+          "publishedAt": "12月30日 11:48",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NRi1oVVJBamlMRXpCalZweGFiblJQcDdsdk1OZEYzckQ5V3hSaHFDeXlfZFhmV2Q1N0dLZ21kWm8zalNDSEpRZjY4Z1Z6TEVJdlRqTmQyU3p3LTU0X2FYXzBHVWdBZWx2OFZB?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-c54e65aa98687c",
+      "id": "news-73f09ee9be8946",
       "type": "event",
       "category": [
         "正在爆"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 128,
+      "hot": 92,
+      "create": 90,
+      "time": 228,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:44",
+      "eventDate": "12月30日 11:48",
       "status": "公开新闻源已采集",
       "brands": [
-        "零跑"
+        "特斯拉"
       ],
       "models": [],
-      "title": "11年达成年销百万，零跑跑出中国自主品牌最快速度",
-      "summary": "新浪财经于12月29日 13:44发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "title": "电子门把手惹麻烦，特斯拉370万辆车被调查",
+      "summary": "汽车之家于12月30日 11:48发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 11:48",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 11:48",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MbHZmcXZ3ZFVwT1dBckt0bzN3bjhULWU1TjRtR0tHbHhQVEdZZTV1Skhyem1EOWtpX3YzSzM0aFlla0NTVnlyOVZBV3lKRVl1ZlRab1R4VjhjZVE?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-e14e82b7fdcd25",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 230,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:46",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "吉利"
+      ],
+      "models": [],
+      "title": "独家：吉利汽车集团副总裁王波毕业于吉利自办高职院校？不是！是自学考试文凭！但能力强很受器重",
+      "summary": "新浪财经于12月30日 11:46发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 新浪财经",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：新浪财经",
-        "发布时间：12月29日 13:44",
+        "发布时间：12月30日 11:46",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2514,36 +3156,40 @@
       "sources": [
         {
           "name": "新浪财经",
-          "publishedAt": "12月29日 13:44",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFRDaGdqUm1DNkFBM1dyVzVxdnliNFRCOEM2NC1sVUF5Unc5dk54anhCb2x6QzNaamtKbXNwR0YwUDI5MGNCTnVRU3pORXNQcDFNVldESkI1NkcwSUZNYXU4c0tMRG9tWmhxQU5oaFBuVjQycTdlTGhHc2pjSGxoQ0lIRGpuNW8?oc=5"
+          "publishedAt": "12月30日 11:46",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSZURHQ0NtVDYxMXFvd0U2bnBsZ0M5VlNsSm1hZWJPUTBwT2pyWU1iM3ZlNGx4amhLVDNjaDA5dkFQNl9KZVFkX0NnRVhfZHIyQm1SM1Y2SGZja0VBUlo5STdfcHdmbHlnZk5YU1NqSm5lamhBb2FfbDJjcTg1dW8?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-e46e25d51e6c58",
+      "id": "news-61b13756e7d991",
       "type": "event",
       "category": [
         "正在爆"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 130,
+      "hot": 92,
+      "create": 90,
+      "time": 231,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:42",
+      "eventDate": "12月30日 11:45",
       "status": "公开新闻源已采集",
       "brands": [
-        "汽车行业"
+        "乐道",
+        "小鹏"
       ],
-      "models": [],
-      "title": "汽车业一年超150位高管换岗，BBA换帅成效待考",
-      "summary": "新浪网于12月29日 13:42发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "models": [
+        "X9",
+        "L90"
+      ],
+      "title": "30万纯电大六座SUV横评：奕境X9、小鹏GX、乐道L90三车对比，谁更懂家庭出行+FAQ",
+      "summary": "新浪网于12月30日 11:45发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：新浪网",
-        "发布时间：12月29日 13:42",
+        "发布时间：12月30日 11:45",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2553,160 +3199,37 @@
       "sources": [
         {
           "name": "新浪网",
-          "publishedAt": "12月29日 13:42",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aRmIxRmdYY1RyaWlQQncyd1ExaVVRRENuYnh6Q0NXTFdxak1GMGRWNjZFbzREZ2lQdF9keENhQy1LQ0pkNEJMcUUtOVZZQU9NZWVvbWdJSGlkTUVlTmtpOFNFcFNpVTZqeTJsNFBDZmJEZw?oc=5"
+          "publishedAt": "12月30日 11:45",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZVHhRYm9NenlkN29EVXJaNjF2RVoyQ0ZMd2RFWmxZNWhPblpKTWxYQl9qX3JDelhVSnBSSDZpSkt4dWJTa09zWng5MHVtZmw2ZXNHZ1RoOU9UZHMyUEw0?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-da694cf752c7fc",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 133,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:39",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "四部门拟设两冬一夏门槛，2027年新车申报或锐减",
-      "summary": "汽车之家于12月29日 13:39发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 13:39",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 13:39",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZcnVmV3ZlZThXanJiMHdDR2tldmdZWjNlM2ZXR3prTFFXV1RhQk1ZbHF5aVNiVmlldVIta2ozZnlpTGxYS0YtMC1ZTVhvWkk2c3EzbW55ZVhlcTA?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-2e88d43668e6a5",
+      "id": "news-1bfed53f6fa893",
       "type": "event",
       "category": [
         "正在爆",
         "行业数据"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 136,
+      "hot": 92,
+      "create": 90,
+      "time": 236,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:36",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "零跑"
-      ],
-      "models": [],
-      "title": "首个年销量过百万新势力车企诞生：零跑逆袭成功",
-      "summary": "中华网新闻于12月29日 13:36发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 中华网新闻",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：中华网新闻",
-        "发布时间：12月29日 13:36",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "中华网新闻",
-          "publishedAt": "12月29日 13:36",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11b2hIMVNLeXVXc3VUYl9SczJBT09kQU1ZNkR0aGwtZHZoOFBoU2tPVGcyMkJLMkJIbXk4UWhHQ2NGNG42ekRmcmNfT1FtUWJfakNkV0dwNkc0NWpUWU05OTRQNXdCVXQ2REJ1WERzNVY?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-e58cfb84a7ac00",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 138,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:34",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "沃尔沃"
-      ],
-      "models": [
-        "S90"
-      ],
-      "title": "沃尔沃S90 PHEV值不值得买？降价后27.69万起的旗舰插混，3个维度说清+FAQ",
-      "summary": "新浪网于12月29日 13:34发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 13:34",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 13:34",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mbUxSWjVWWXc2d0JURDJxYjdKLVV4Wjh5LUxEVzMtMm9NMDEtbnFfcmZGWkQtUHNBeS12X09zVnJRREJnUzZYZUhXa2dUT25tTUZRM3NOeXhPNFh5OWww?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-4c4d070eec234c",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "补能与续航"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 138,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:34",
+      "eventDate": "12月30日 11:40",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
-      "models": [
-        "海豹06DM"
-      ],
-      "title": "海豹06DM-i混动2026怎么选？11.19万起旅行版续航300km，4款配置+购车权益全解析+FAQ",
-      "summary": "新浪网于12月29日 13:34发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
+      "models": [],
+      "title": "美国汽车市场：亚洲三大车企销量有望首次反超美国本土车企",
+      "summary": "재경일보于12月30日 11:40发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 재경일보",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 13:34",
+        "来源：재경일보",
+        "发布时间：12月30日 11:40",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2715,79 +3238,37 @@
       ],
       "sources": [
         {
-          "name": "新浪网",
-          "publishedAt": "12月29日 13:34",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cUNWMk10eWx6bzZlNkJYbXBNbFN1ZHNWeE1YSUI4YzVRdjJxYkpfMUZNM2FtUEFqaDh0ZHVzSlV4eXJXVUlBa2pITEVQUkxhRkVoeU5PamlFX3FHcU9r?oc=5"
+          "name": "재경일보",
+          "publishedAt": "12月30日 11:40",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84V3FfWWZ2NktuRmJZVjUzMXJfdDlwOFNoSXV6dEc1Y09WWlJ6alJqMThHLVJ2aTNDd0p5ZlZ3aHhick5rZFlFNGNQdkk1QTc0T0F1SkphaVlOenJfOXA2OGZ3?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-e840def001b31b",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "补能与续航"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 138,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:34",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "零跑"
-      ],
-      "models": [
-        "B10"
-      ],
-      "title": "零跑B10实测续航深度解析：510km与600km双版本真实达成率到底多少？附FAQ",
-      "summary": "新浪网于12月29日 13:34发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 13:34",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 13:34",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Zd3NhNmtuZmZSNEtlenlMYkl2MThNTWIzWmZEQWN5dDBiWDFuR3kyNDdtMkhhMHI2RGo4NGdyc196b2htUXZHNWtFU1VoMUJDeWJ5ZGl5aWF5Y21aYkJF?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-6e9e10998a57eb",
+      "id": "news-19da1bba16b193",
       "type": "event",
       "category": [
         "正在爆"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 138,
+      "hot": 92,
+      "create": 90,
+      "time": 241,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:34",
+      "eventDate": "12月30日 11:35",
       "status": "公开新闻源已采集",
       "brands": [
-        "比亚迪"
+        "特斯拉"
       ],
       "models": [],
-      "title": "哪些车有兆瓦闪充？比亚迪五大品牌超20款车型已搭载，附兆瓦闪充车型清单+FAQ",
-      "summary": "新浪网于12月29日 13:34发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
+      "title": "涉及约370万辆车：一旦电瓶亏电，车外人无法用门把手开门！特斯拉遭多起投诉：有父母砸车窗救孩子| 每日经济新闻",
+      "summary": "每日经济新闻于12月30日 11:35发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 每日经济新闻",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 13:34",
+        "来源：每日经济新闻",
+        "发布时间：12月30日 11:35",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2796,163 +3277,40 @@
       ],
       "sources": [
         {
-          "name": "新浪网",
-          "publishedAt": "12月29日 13:34",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUEJnRnpCTjRqMk5aVjAxN2oyNk1lTG1TUHhEVW0zLXEwVXlscVJlWHZzZmR4c1FHYVN5V240b0NiY2ZIQTJjUFNaVVNfcFNyT0dadG1ramZQQ1E4eGVN?oc=5"
+          "name": "每日经济新闻",
+          "publishedAt": "12月30日 11:35",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yTDE4VVJNWnJDNnVWMzVpUi14cGpQb29oQVVoX3p3NDFWZGdvajFPM2JldTZoVUpKOWlDa2xlcHBPekdHNFpWQU1Dc3FBb2dDVmdpQW1rZVcyRXJXZ1RYWEtRWWFJZw?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-6e9b7ea7b24ede",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "补能与续航"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 138,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:34",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "零跑"
-      ],
-      "models": [
-        "C10"
-      ],
-      "title": "零跑C10纯电续航深度实测解析：605km+800V快充到底够不够用？附版本配置对照+FAQ",
-      "summary": "新浪网于12月29日 13:34发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 13:34",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 13:34",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyVldrRmFCTkh6UTQ0Q0RYcHZRZlVTSWhUTUlkcnN5V1pxbU0tTFdnRGZwU3k2TGVVNnNiUFE0TG14Z2ZDY1RWR2E2VDFaQU9PaVhYNUsyVGdONEh3QjJZ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-e88cc7409793d5",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 143,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:29",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "东风"
-      ],
-      "models": [],
-      "title": "半年六家车企换将，东风求解“新旧动能”失效焦虑",
-      "summary": "汽车之家于12月29日 13:29发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 13:29",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 13:29",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nbHJOdXI2U3NPcGR1bjlGXzByZmpSV2FQaGhSRF9aVDF0b24xbFZCX3o1MmtLdTY1Nm1aLVA0VmQ3SGlmY1VzbkU4RXpJRDVtWGx4MXhtWWVwUm8?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-0a107fc6c56a30",
+      "id": "news-5666aee9ceb753",
       "type": "event",
       "category": [
         "正在爆",
         "智能驾驶"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 152,
+      "hot": 92,
+      "create": 90,
+      "time": 242,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:20",
+      "eventDate": "12月30日 11:33",
       "status": "公开新闻源已采集",
       "brands": [
         "理想"
       ],
-      "models": [],
-      "title": "前理想智驾掌舵人郎咸朋加盟新石器无人车",
-      "summary": "汽车之家于12月29日 13:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 13:20",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 13:20",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhX2hOa29RZzVtZmtlRjF2YXVpWEhDemxuR3lSTGlSYlVHcHg1Q3BfRVZYUW5XNXI3d3NHSWJUNEN6M3NWUDlOY0d1SS12cDZQdFFubnZ1b0gtbTg?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-05138c829ed1e2",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报",
-        "智能驾驶"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 152,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:20",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
       "models": [
-        "L3",
         "L4"
       ],
-      "title": "上海：加快推动L3、L4级自动驾驶汽车应用，支持打造智能出租等_新车上市",
-      "summary": "中金在线于12月29日 13:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 中金在线",
+      "title": "理想智驾“掌舵人”郎咸朋加盟新石器，挑战 L4 百万台量产",
+      "summary": "具身之家于12月30日 11:33发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 具身之家",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：中金在线",
-        "发布时间：12月29日 13:20",
+        "来源：具身之家",
+        "发布时间：12月30日 11:33",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -2961,40 +3319,158 @@
       ],
       "sources": [
         {
-          "name": "中金在线",
-          "publishedAt": "12月29日 13:20",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VRUlLZl9obG5OT3VqaDROWWhWWTRjWURhX2ZiYmRXNWdaaUh0SWhPb2NWdDV5S2VEREx0d1o3cjhidnBITU81eENkMnczSkgtZVVFbWFuYmd5OEZhLVdBNVhqMjM3TEFjczRYQ2dR?oc=5"
+          "name": "具身之家",
+          "publishedAt": "12月30日 11:33",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52LXBUaHVEcnlSOHZDbnR4TUhodlhGOXBlZWRCNjRTckhNQXpVMTdnSGtMbHJWbFFiamRvY2VPbGRxRzh4a3hsX3cwaHQ?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-274e2656840ddd",
+      "id": "news-a8d0a76a3539b4",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 245,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:30",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "零跑"
+      ],
+      "models": [],
+      "title": "网传零跑汽车与宁德时代合作换电业务，企业方暂未回应",
+      "summary": "汽车之家于12月30日 11:30发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 11:30",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 11:30",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNUlNkWUlyVU9NakhfQWx2OEZyUHpqQ2ZwWHd3Q25ndzJDUXVpRWFONlFjNXJjekVSMUlIT1lBc1lIZmtXRlFvWlVUTGdnRXFTSklwN1FOc09nbThrVnZZSkVaNW9vQWhCTHJr?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-94577c0ef736f4",
+      "type": "event",
+      "category": [
+        "正在爆"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 248,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:28",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "特斯拉"
+      ],
+      "models": [],
+      "title": "特斯拉电子门把手调查扩至370万辆，34起投诉29起称被困",
+      "summary": "汽车之家于12月30日 11:28发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 汽车之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：汽车之家",
+        "发布时间：12月30日 11:28",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "汽车之家",
+          "publishedAt": "12月30日 11:28",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5R1VYNk1KMklRVWdwb0NRQWhxS1p2NVNMNE1QYWcwNHZDU1dndzdIRXJLdXB5S2dVZzZaMjF2WVBubldNU3F2MGZmUmRxQl9vQmNHc3ltU2NhTWs?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-891dcffc3fb947",
       "type": "event",
       "category": [
         "正在爆",
         "新车情报"
       ],
-      "hot": 94,
-      "create": 92,
-      "time": 152,
+      "hot": 92,
+      "create": 90,
+      "time": 249,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 13:20",
+      "eventDate": "12月30日 11:27",
       "status": "公开新闻源已采集",
       "brands": [
-        "长城"
+        "腾势"
+      ],
+      "models": [],
+      "title": "腾势Z正式上市 售价53.99万元起",
+      "summary": "新华网客户端于12月30日 11:27发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新华网客户端",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：新华网客户端",
+        "发布时间：12月30日 11:27",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "新华网客户端",
+          "publishedAt": "12月30日 11:27",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3p1c2VyWDNQSGczbGg1SF9qNmRNNndDVzI4UDJKNmFuQkdQZ2lEbG9LTENsX0J6dmNVNU9oczFKSFFFQkwzT21XcEVQY3puQUdjNXBnSFR1ODRQNzlnblMtdTBpWmFvckxnTXViLUxmSlNOcFY2OURtZVRjTjVzOXl2OXhRaUpCWGstaTBQcV81Nl9ydzV6Qnl3?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-5e68bfd3ae95ce",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "新车情报"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 249,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:27",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "小鹏"
       ],
       "models": [
-        "GT3"
+        "L05"
       ],
-      "title": "对标法国勒芒传长城保定国际赛车场动工GT3赛车将于2027年发布_新车上市",
-      "summary": "中金在线于12月29日 13:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 中金在线",
+      "title": "13.98万起！小鹏MONA L05领衔 刚上市纯电大五座横评",
+      "summary": "新浪网于12月30日 11:27发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：中金在线",
-        "发布时间：12月29日 13:20",
+        "来源：新浪网",
+        "发布时间：12月30日 11:27",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -3003,242 +3479,38 @@
       ],
       "sources": [
         {
-          "name": "中金在线",
-          "publishedAt": "12月29日 13:20",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRY2NpRENnbG9YZ2loSURaeFNXTy1YZjcteUJNRFpQb2N5bFVmTzAwUHZwRDhCVW9VWGtQVWFicmsyWXN5SkJNUXRzNTBLRUZ2bkdWV1NHMThvZ21TdzYwRk0tRTBmN05JY25wWTNR?oc=5"
+          "name": "新浪网",
+          "publishedAt": "12月30日 11:27",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12N1lvNzd4eUtOd0txSkxoY25Jb3NGMlFJV1dLZ3FSNXFQU09RTmNlWTl4NDZoMWdreUZaRGs5TlVpMGhrYWoxSkp1Zjk4bGt6ZDU3c2ZpOTIzWVFkaWpJ?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-f3ed9c222ef66d",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 94,
-      "create": 92,
-      "time": 169,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:02",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "尊界"
-      ],
-      "models": [],
-      "title": "尊界旗舰SUV专利图浮现，余承东预告明年初上市",
-      "summary": "汽车之家于12月29日 13:02发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 13:02",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 13:02",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xYkZEU2NkZW1NYTRvU2NSckdnSU5MZ2JKX3p1ZWEtQzQ5YWt5MGFXZ0VsOUZsYkZlNXVSLUpXTVlmTXVUNFpWdFZGbmwzcG45SUpPTERoUkU1VTg?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-22b5cc5f4125fd",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 169,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 13:02",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "两冬一夏挡住速成车，2027年新车数量会锐减？",
-      "summary": "汽车之家于12月29日 13:02发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 13:02",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 13:02",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmcl93SGZjSkF6eXNOazRCcGh6RmNFb0ZOVERndTgwcnUxakxFS2JKamFxYjRjREFoOF9WWTN1X2Z2VlRtOXp6ZkFocUoyUUdaTlZTZGliQlUycGFkRTZJZVJUVGc1QmdqSm1N?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-dee9ae39be4940",
+      "id": "news-a94e00e7877273",
       "type": "event",
       "category": [
         "正在爆",
         "补能与续航"
       ],
-      "hot": 93,
-      "create": 91,
-      "time": 178,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:54",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [
-        "L05"
-      ],
-      "title": "四款新品电动大五座横评：13.98万起的MONA L05把635km续航和87%得房率一起给到",
-      "summary": "新浪网于12月29日 12:54发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 12:54",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 12:54",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZZmlhclp6NEl5RHhfZ015X3B3UU5yWVdkNWR2ZFFuOEdvZkxjUk1ORmQ4dmd2LXoyMExHY1BFcklYelA3YWxvdDMzdDJBNmIzWDVtUUkzQ3Bqbk82QWpJ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-6ba422879bae75",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 93,
-      "create": 91,
-      "time": 178,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:54",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [
-        "X9"
-      ],
-      "title": "27.98万元起，奕境X9纯电版上市：10款六座纯电SUV海选硬核参数",
-      "summary": "新浪网于12月29日 12:54发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 12:54",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 12:54",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qQmpqbUJlS2ctdTdYQ2Z5WFdicERnMEdlTXlzZlpSNENzZ1JGX192QjNhZkFiV0N4dkk1VU1rMUxaSDBYQkd6Q3N3OFNRVU03SU9MdVZleFAxMXpDMEs4?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-1d285c137d0fe3",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
       "hot": 92,
       "create": 90,
-      "time": 180,
+      "time": 256,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 12:52",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "蔚来"
-      ],
-      "models": [
-        "ES8"
-      ],
-      "title": "蔚来ES8二手2026款值不值得买？一年保值率77.5%+配置解析与选购建议+FAQ",
-      "summary": "新浪网于12月29日 12:52发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 12:52",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 12:52",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53T0wxNTFZTjNoMURrOUc5bTcxRmFoZ0h3M3ozSG1XWnB2eUZCRnNwUDF2emxITThQUmdXRGlKUUtIQWhLQTlqVlNZazRTTTFLM1ZqQjdYX2s0TFBkS25R?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-c1ad69c6fd3308",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 191,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:41",
+      "eventDate": "12月30日 11:20",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
       "models": [],
-      "title": "quattro加后轮转向，30万级SUV底盘怎么看",
-      "summary": "汽车之家于12月29日 12:41发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
+      "title": "一系列新型电池技术或将改写电动汽车格局",
+      "summary": "IDNFinancials于12月30日 11:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · IDNFinancials",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 12:41",
+        "来源：IDNFinancials",
+        "发布时间：12月30日 11:20",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -3247,81 +3519,77 @@
       ],
       "sources": [
         {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 12:41",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01UjdnaHk1cW9ta01UR21ZelJlVWlaV2xwbDFaLTB5eEhZTXg2c3d3anhlcGNDYlktY2VqMmd4U1V5RktRWFRMMTA4UDlvM0F4WUdHS0YtY1hwMmc?oc=5"
+          "name": "IDNFinancials",
+          "publishedAt": "12月30日 11:20",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOUUVDR1V4X09NYWxWM3NTenVqYnB6NnNNYUsyMmJ2Skp6VXdjbnFtN0ltQXltWDVTd0U5Nm9wSHdJXzlsWDBHd3FVUUpIQlhYTnEwRDZZNmJZVVVLc3Q3RmJGR0I3MXZ3Vmw5cWVmcWNWRjBfWDUzRE45Y1c5OTYwbXZNZzdqZkNlS0ZXeVMtell6U05RVlpBWnU2cWtvXzZPQ0VuU3dsb2tOX2dHZGhZT3hKc1RHQV9ld2FoWW56ZTlyQzdkNzJ0Wjlwb1lCWkY2aHVyOWxZSVVaeEhpNHFZVGk1bjMwbVNPUW5KUkJ4R3k3bmwtVW11bTVRWk5pY2NzR3hEbElvT254cDRDVXY3VDhYYl9TSlJENlowWU0teGdsSVVEVzBIWG1mQXFkbWp3OEZOUFNrM0pHQnM?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-901d5909e7a9ac",
+      "id": "news-60ce69801eced9",
+      "type": "event",
+      "category": [
+        "正在爆",
+        "政策动态"
+      ],
+      "hot": 92,
+      "create": 90,
+      "time": 258,
+      "timeText": "24 小时内",
+      "eventDate": "12月30日 11:18",
+      "status": "公开新闻源已采集",
+      "brands": [
+        "特斯拉"
+      ],
+      "models": [],
+      "title": "电子门把手惹麻烦！特斯拉遭监管机构调查：涉及370万辆车",
+      "summary": "驱动之家于12月30日 11:18发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 驱动之家",
+      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
+      "points": [
+        "来源：驱动之家",
+        "发布时间：12月30日 11:18",
+        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
+      ],
+      "angles": [
+        "从标题中的具体车型或事件切入，补充关键数字与背景",
+        "对照同级车型、同类政策或品牌动作解释影响"
+      ],
+      "sources": [
+        {
+          "name": "驱动之家",
+          "publishedAt": "12月30日 11:18",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CUVZJWUJ4TW83Nkpid01SMTJiVDQxWGIwdnpSU2NPYzlvZFVpNzRWNEZxZk10OXA3dk1UWm9aRXZrMDlmR3VVMjM4MG92TnFhSVRITXg4aVc?oc=5"
+        }
+      ],
+      "collectedDate": "2026-12-30",
+      "freshness": "today"
+    },
+    {
+      "id": "news-f06def94c6e41c",
       "type": "event",
       "category": [
         "正在爆"
       ],
       "hot": 92,
       "create": 90,
-      "time": 193,
+      "time": 260,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 12:39",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "奥迪"
-      ],
-      "models": [
-        "Q3"
-      ],
-      "title": "二手报价12.98万，奥迪Q3，行驶1.72万公里，0次过户",
-      "summary": "汽车之家于12月29日 12:39发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 12:39",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 12:39",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvUkJ0b2s4RHg0X25ic3dWZkhoVDM2MWJhZUVTYmJ1TFc4VGVCVGVldjMxX1hBc0k3dlVhX0xndXBJZWNBZ0xJYUhnV0hWQlBCZkdET1ZVV0czOTg?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-8116f43f137f13",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 196,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:36",
+      "eventDate": "12月30日 11:16",
       "status": "公开新闻源已采集",
       "brands": [
         "汽车行业"
       ],
-      "models": [
-        "YU7"
-      ],
-      "title": "小米YU7 GT这车到底怎么样？涨价前38.99万起、纽北最速SUV，二手准新比新车还贵+FAQ",
-      "summary": "新浪网于12月29日 12:36发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "models": [],
+      "title": "15万级大五座新能源SUV怎么选？14款+FAQ",
+      "summary": "新浪网于12月30日 11:16发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
       "keyFact": "24 小时内 · 新浪网",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
         "来源：新浪网",
-        "发布时间：12月29日 12:36",
+        "发布时间：12月30日 11:16",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -3331,15 +3599,15 @@
       "sources": [
         {
           "name": "新浪网",
-          "publishedAt": "12月29日 12:36",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xdElUNTU0UnZzbmJLdmtzanlwNmtKREdrWGdINzYxdDZmMjh4OEwxUEJKYkVIZC1oVlZpQTRYQkRmN0tYb0hfQlBUb2pZb1NzbVpza0VibTU5eXB1NUNZ?oc=5"
+          "publishedAt": "12月30日 11:16",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qWWlxV3Y5LVk3UU9Ed3VZZUFIRjh5RWN2cUxxNS13N2tMSGIzR1otWXYxZTlNMU9hWTBhSkVFZkV2N1BDYUtRV1NLcm0xOGlkS3llT3NsNDhjN0IxWVEw?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
-      "id": "news-d94fd5025b4ea3",
+      "id": "news-5159d9d06cbba1",
       "type": "event",
       "category": [
         "正在爆",
@@ -3347,21 +3615,21 @@
       ],
       "hot": 92,
       "create": 90,
-      "time": 201,
+      "time": 263,
       "timeText": "24 小时内",
-      "eventDate": "12月29日 12:31",
+      "eventDate": "12月30日 11:13",
       "status": "公开新闻源已采集",
       "brands": [
-        "汽车行业"
+        "特斯拉"
       ],
       "models": [],
-      "title": "2026年，中国将召回56家制造商生产的超过1000万辆汽车。",
-      "summary": "Vietnam.vn于12月29日 12:31发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · Vietnam.vn",
+      "title": "美国升级特斯拉电子门把手安全调查",
+      "summary": "马来西亚东方日报于12月30日 11:13发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
+      "keyFact": "24 小时内 · 马来西亚东方日报",
       "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
       "points": [
-        "来源：Vietnam.vn",
-        "发布时间：12月29日 12:31",
+        "来源：马来西亚东方日报",
+        "发布时间：12月30日 11:13",
         "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
       ],
       "angles": [
@@ -3370,288 +3638,12 @@
       ],
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "publishedAt": "12月29日 12:31",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1Mwc2FqUEZuYzJYMGZRRlRYMkZRcW5FWE5PeWpvNTM2ZU45WkpXTm9uck04a1ZlVkpCVU5SSGJ6MnpPQU5namlnMHFhZUtBZDk5MWQ5dTVrRkgxTWFUUVJpc3RGdTdoc3k1ZnJpV2pQY0toRlFXTEI2YmduS0daTy1XdFhlVmJOeDdXbllFSWQ1Y0RCV1lFLWN1QQ?oc=5"
+          "name": "马来西亚东方日报",
+          "publishedAt": "12月30日 11:13",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYnRDV1NkUkVhT20wZk92bHlUNFlQdmlSeGlGdlNSMXNld2huQkVlQ2VYS1lWMFlfOUpPcnM0a1NoUXoyYi1hV2kycHdobklnTTVSWlZJcURpdEQ2YUhSai1SODAwS1N2c01CemI3ZXFSQQ?oc=5"
         }
       ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-d1d6de50d344b4",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "新车情报",
-        "行业数据"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 204,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:28",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "荣威家越07插混怎么选？4款版本配置差异+上市交付信息全解析+FAQ",
-      "summary": "新浪网于12月29日 12:28发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 12:28",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 12:28",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xQXFHSUFWLWpDemxRTEQxWGg2WmJGV2o4SFpiQTd4dnd0ejN4S0JaU0dMWmppWmM3NXFEbmhCTkpTdl9DdG5mUG5EUjZQaXVLV3hOc2VqWUlOeEU0Y3ZodVhiWFphc3ZNTEVnaHg3VWNNUQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-d257a81b897689",
-      "type": "event",
-      "category": [
-        "正在爆",
-        "智能驾驶"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 208,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:24",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "零跑"
-      ],
-      "models": [],
-      "title": "零跑汽车成首家年销百万辆新势力 智驾将量产上车冲击140万辆目标",
-      "summary": "新浪网于12月29日 12:24发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 12:24",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 12:24",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05QjRISFZERzRvRlFkWnJHUy1qT014dVBSTnNWZi1PcmhnLTVxbFZ3SVhzc1NqYW1qTkQ0MmRYbkR5bEZSUk9KdW9FN0lvbGRVdFd6UXg5aHRnOGFXTFU0RUF5bk8ybEVpZW0tb3VYSURtb0lBb29hV2sxMXI1M1U?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-a5a251828a71a8",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 212,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:20",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "增程和插混技术谁更先进？6个真实数据说清，选错白花3万+FAQ",
-      "summary": "新浪网于12月29日 12:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 新浪网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：新浪网",
-        "发布时间：12月29日 12:20",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "新浪网",
-          "publishedAt": "12月29日 12:20",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10VWtKbE5LTzZOZjFtZ1lTd2JaamppLWJTWDdJbXp1cUhCc0pINEZVLWdRc3R4SW9jYXFidXV1cWM5RVdQc19GeGVQcEhSM3Y4NUlMenB2YllVVExyY1RyTzFoNDlJYUR1YzlMV2VUZmkxUQ?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-67ac8eb1c5be42",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 212,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:20",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "汽车行业"
-      ],
-      "models": [],
-      "title": "2026中国汽车十大新闻",
-      "summary": "汽车之家于12月29日 12:20发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 12:20",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 12:20",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZEhPV3UtVzNqbVYxbzlBcmhqMUl3ZmVhZnpOMzk4QVJiMjhUN2RGQlhreEdDTTlBenh0XzlhNm1ORVQtLUVQMFRONy1xeGpMbzQ3M2s0Z2EwTGxFektXamQ1VmFQWTR0LWxj?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-73115ed1438603",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 221,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:10",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "大众"
-      ],
-      "models": [],
-      "title": "反向出海！大众把中国研发的新能源车卖去越南",
-      "summary": "汽车之家于12月29日 12:10发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 12:10",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 12:10",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04c05VWklPMVYxUVdZZ0ttRHlqWUlFN21YU0lSbkQ0YXV2S2x6Q3hYZGZTaUVVbENTRGNqTERSXzRVNWltZGJXWmlfLVQ3ZmRQY2JqVFpTakJSMHM?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-db16426824e14b",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 226,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:06",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "比亚迪"
-      ],
-      "models": [],
-      "title": "从智能汽车到物理AI，地平线与比亚迪的关系为何更进一步？",
-      "summary": "潮起网于12月29日 12:06发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 潮起网",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：潮起网",
-        "发布时间：12月29日 12:06",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "潮起网",
-          "publishedAt": "12月29日 12:06",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5OTZIZ3N2SWlEUnBGUlhmN3dTaFpHWkFVSUN5TzM5VDFiOV9EWE5rS3J1ZE5KeEpWbTdFM3RSaGc4Q3VmWmVMZXJKdVE2RXdZUFhoNHh4R09IcVZid1k3VVhycw?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
-      "freshness": "today"
-    },
-    {
-      "id": "news-1a4d3cae7acd06",
-      "type": "event",
-      "category": [
-        "正在爆"
-      ],
-      "hot": 92,
-      "create": 90,
-      "time": 228,
-      "timeText": "24 小时内",
-      "eventDate": "12月29日 12:04",
-      "status": "公开新闻源已采集",
-      "brands": [
-        "极氪"
-      ],
-      "models": [],
-      "title": "别再只盯超跑，极氪001蝙蝠战车把猎装玩成英雄座驾",
-      "summary": "汽车之家于12月29日 12:04发布了这条汽车动态；标题已保留具体品牌、车型或事件信息。",
-      "keyFact": "24 小时内 · 汽车之家",
-      "why": "按发布时间、跨关键词命中和多源重复信号排序，便于创作者快速判断当天选题价值。",
-      "points": [
-        "来源：汽车之家",
-        "发布时间：12月29日 12:04",
-        "热度信号：命中 1 个汽车主题，跨源/重复 1 次"
-      ],
-      "angles": [
-        "从标题中的具体车型或事件切入，补充关键数字与背景",
-        "对照同级车型、同类政策或品牌动作解释影响"
-      ],
-      "sources": [
-        {
-          "name": "汽车之家",
-          "publishedAt": "12月29日 12:04",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPZzExT25qVDJIUFp3anBqN1dkaWlkdmdtSDNqX0NBVFlLYXJHN191ZU5ueW50bFZuTTZheFpjWlk5ZlltakdrZFhsR1VQSzg3SXl4RDRyODZTSnc?oc=5"
-        }
-      ],
-      "collectedDate": "2026-12-29",
+      "collectedDate": "2026-12-30",
       "freshness": "today"
     },
     {
@@ -6776,6 +6768,6 @@
     "minimum": 60,
     "windowHours": 24,
     "snapshot": "data/staging/events.json",
-    "collectedAt": "2026-12-29T15:52:55+08:00"
+    "collectedAt": "2026-12-30T15:36:30+08:00"
   }
 }
